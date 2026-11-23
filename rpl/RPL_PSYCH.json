@@ -1,8 +1,8 @@
 {
  "metadata": {
   "zrodlo": "Rejestr Produktów Leczniczych, eksport CSV (rejestrymedyczne.ezdrowie.gov.pl)",
-  "stan_na_dzien": "2026-11-16",
-  "sha256_zrodla": "bceaf69fe3aa758444c07aef40007d67f66954a3cf2de735757fea9d2580fba1",
+  "stan_na_dzien": "2026-11-23",
+  "sha256_zrodla": "5058bb027507af570fdb20995fd95ff3fd50ccbc142ad89dc33ef6e3bbf0ddf1",
   "atc_prefiksy": [
    "N03",
    "N05",
@@ -32030,7 +32030,7 @@
    ],
    "podmiot": "Tarchomińskie Zakłady Farmaceutyczne \"Polfa\" S.A.",
    "pozwolenie": "27591",
-   "waznosc_pozwolenia": "2028-01-02",
+   "waznosc_pozwolenia": "Bezterminowe",
    "chpl": "https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/medicinal-products/45869/characteristic",
    "ulotka": "https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/medicinal-products/45869/leaflet",
    "komunikaty_bezpieczenstwa": [],
@@ -32109,7 +32109,7 @@
    ],
    "podmiot": "Tarchomińskie Zakłady Farmaceutyczne \"Polfa\" S.A.",
    "pozwolenie": "27592",
-   "waznosc_pozwolenia": "2028-01-02",
+   "waznosc_pozwolenia": "Bezterminowe",
    "chpl": "https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/medicinal-products/45870/characteristic",
    "ulotka": "https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/medicinal-products/45870/leaflet",
    "komunikaty_bezpieczenstwa": [],
@@ -52024,7 +52024,7 @@
    "moc": "600 mg",
    "postac": "Tabletki powlekane",
    "atc": [
-    "N03AX12"
+    "N02BF01"
    ],
    "podmiot": "Teva Pharmaceuticals Polska Sp. z o.o.",
    "pozwolenie": "11817",
@@ -53013,7 +53013,7 @@
    "atc": [
     "N03AX27"
    ],
-   "podmiot": "Marinus Pharmaceuticals Emerald Limited",
+   "podmiot": "Immedica Pharma AB",
    "pozwolenie": "",
    "waznosc_pozwolenia": "",
    "chpl": "",
@@ -65053,7 +65053,7 @@
      "status": null,
      "pozwolenie_eu": null,
      "id_opakowania": "78318",
-     "opis": "100 tabl.",
+     "opis": "100 tabl. w blistrze",
      "refundacja_A1": [
       "ryczałt"
      ],
@@ -65087,7 +65087,7 @@
      "status": null,
      "pozwolenie_eu": null,
      "id_opakowania": "151745",
-     "opis": "100 tabl.",
+     "opis": "100 tabl. w butelce",
      "refundacja_A1": [
       "ryczałt"
      ],
@@ -67438,7 +67438,7 @@
    "id": "100311524",
    "nazwa": "Corbilta",
    "nazwa_powszechna": "Levodopum + Carbidopum + Entacaponum",
-   "substancja": "Entacaponum 200 mg + Carbidopum 31.25 mg + Levodopum 125 mg",
+   "substancja": "Carbidopum 31.25 mg + Levodopum 125 mg + Entacaponum 200 mg",
    "moc": "125 mg + 31,25 mg + 200 mg",
    "postac": "Tabletki powlekane",
    "atc": [
@@ -72373,64 +72373,6 @@
    ]
   },
   {
-   "id": "100510204",
-   "nazwa": "Melatonin Orion",
-   "nazwa_powszechna": "Melatoninum",
-   "substancja": "Melatoninum 3 mg",
-   "moc": "3 mg",
-   "postac": "Tabletki",
-   "atc": [
-    "N05CH01"
-   ],
-   "podmiot": "Orion Corporation",
-   "pozwolenie": "29470",
-   "waznosc_pozwolenia": "2031-06-19",
-   "chpl": "https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/medicinal-products/51020/characteristic",
-   "ulotka": "https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/medicinal-products/51020/leaflet",
-   "komunikaty_bezpieczenstwa": [],
-   "opakowania": [
-    {
-     "gtin": "06432100108685",
-     "kategoria": "Rp",
-     "status": null,
-     "pozwolenie_eu": null,
-     "id_opakowania": "167692",
-     "opis": "30 tabl.",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    }
-   ]
-  },
-  {
-   "id": "100510211",
-   "nazwa": "Melatonin Orion",
-   "nazwa_powszechna": "Melatoninum",
-   "substancja": "Melatoninum 5 mg",
-   "moc": "5 mg",
-   "postac": "Tabletki",
-   "atc": [
-    "N05CH01"
-   ],
-   "podmiot": "Orion Corporation",
-   "pozwolenie": "29471",
-   "waznosc_pozwolenia": "2031-06-19",
-   "chpl": "https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/medicinal-products/51021/characteristic",
-   "ulotka": "https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/medicinal-products/51021/leaflet",
-   "komunikaty_bezpieczenstwa": [],
-   "opakowania": [
-    {
-     "gtin": "06432100108692",
-     "kategoria": "Rp",
-     "status": null,
-     "pozwolenie_eu": null,
-     "id_opakowania": "167693",
-     "opis": "30 tabl.",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    }
-   ]
-  },
-  {
    "id": "100464962",
    "nazwa": "Melatonin Senaxa",
    "nazwa_powszechna": "Melatoninum",
@@ -73931,6 +73873,64 @@
      "status": "Skasowane",
      "pozwolenie_eu": "EU/1/18/1318/004",
      "id_opakowania": "129808",
+     "opis": "30 tabl.",
+     "refundacja_A1": null,
+     "refundacja_LP": null
+    }
+   ]
+  },
+  {
+   "id": "100510204",
+   "nazwa": "Spoklin",
+   "nazwa_powszechna": "Melatoninum",
+   "substancja": "Melatoninum 3 mg",
+   "moc": "3 mg",
+   "postac": "Tabletki",
+   "atc": [
+    "N05CH01"
+   ],
+   "podmiot": "Orion Corporation",
+   "pozwolenie": "29470",
+   "waznosc_pozwolenia": "2031-06-19",
+   "chpl": "https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/medicinal-products/51020/characteristic",
+   "ulotka": "https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/medicinal-products/51020/leaflet",
+   "komunikaty_bezpieczenstwa": [],
+   "opakowania": [
+    {
+     "gtin": "06432100108685",
+     "kategoria": "Rp",
+     "status": null,
+     "pozwolenie_eu": null,
+     "id_opakowania": "167692",
+     "opis": "30 tabl.",
+     "refundacja_A1": null,
+     "refundacja_LP": null
+    }
+   ]
+  },
+  {
+   "id": "100510211",
+   "nazwa": "Spoklin",
+   "nazwa_powszechna": "Melatoninum",
+   "substancja": "Melatoninum 5 mg",
+   "moc": "5 mg",
+   "postac": "Tabletki",
+   "atc": [
+    "N05CH01"
+   ],
+   "podmiot": "Orion Corporation",
+   "pozwolenie": "29471",
+   "waznosc_pozwolenia": "2031-06-19",
+   "chpl": "https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/medicinal-products/51021/characteristic",
+   "ulotka": "https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/medicinal-products/51021/leaflet",
+   "komunikaty_bezpieczenstwa": [],
+   "opakowania": [
+    {
+     "gtin": "06432100108692",
+     "kategoria": "Rp",
+     "status": null,
+     "pozwolenie_eu": null,
+     "id_opakowania": "167693",
      "opis": "30 tabl.",
      "refundacja_A1": null,
      "refundacja_LP": null
@@ -87299,7 +87299,7 @@
    "id": "100163549",
    "nazwa": "ValproLEK 300",
    "nazwa_powszechna": "Natrii valproas",
-   "substancja": "Natrii valproas + Acidum valproicum",
+   "substancja": "Acidum valproicum + Natrii valproas",
    "moc": "300 mg",
    "postac": "Tabletki o przedłużonym uwalnianiu",
    "atc": [
@@ -102019,13 +102019,13 @@
    "nazwa_powszechna": "Paroxetinum",
    "substancja": "Paroxetinum 20 mg",
    "moc": "20 mg",
-   "postac": "Tabletki",
+   "postac": "Tabletki powlekane",
    "atc": [
     "N06AB05"
    ],
    "podmiot": "InPharm Sp. z o.o.",
    "pozwolenie": "423/21",
-   "waznosc_pozwolenia": "2026-12-01",
+   "waznosc_pozwolenia": "2031-12-01",
    "chpl": "",
    "ulotka": "",
    "komunikaty_bezpieczenstwa": [],
