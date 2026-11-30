@@ -1,6 +1,6 @@
 # Komunikaty bezpieczeństwa — leki psychiatryczne (RPL)
 
-Stan RPL: 2026-11-23
+Stan RPL: 2026-11-30
 
 Brak nowych komunikatów od poprzedniego spisu.
 
