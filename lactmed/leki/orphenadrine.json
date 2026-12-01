@@ -6,23 +6,24 @@
   "Biorphen",
   "Norflex",
   "Norgesic Forte",
+  "Mialgin",
   "Orphengesic Forte",
   "BRN 1885151",
   "Brocadisipal",
   "BS 5930",
   "Disipal",
+  "Brocasipal",
   "EINECS 201-509-2",
   "HSDB 3139",
-  "N,N-Dimethyl-2-(alpha-2-tolylbenzoyloxy)ethylamine",
-  "N,N-Dimethyl-2-(o-methyl-alpha-phenylbenzyl)oxy)ethylamine",
-  "o-Methyldiphenhydramine",
-  "o-Monomethyldiphenhydramine",
-  "Orfenadrina",
-  "Orphenadinum",
-  "Orphenadrin",
-  "Phenyl-o-tolylmethyl dimethyaminoethyl ether"
+  "UNII-AL805O9OG9",
+  "CHEBI:7789",
+  "DTXSID3023396",
+  "DTXCID003396",
+  "M03BC01",
+  "N04AB02",
+  "N,N-dimethyl-2-[(2-methylphenyl)-phenylmethoxy]ethanamine"
  ],
- "zaktualizowano": "2024-08-15",
+ "zaktualizowano": "2026-11-15",
  "url": "https://www.ncbi.nlm.nih.gov/books/n/lactmed/orphenadrine/",
  "sekcje": [
   [
@@ -40,6 +41,10 @@
   [
    "Drug Levels and Effects > Effects on Lactation and Breastmilk",
    "Orphenadrine has anticholinergic activity. Anticholinergics can inhibit lactation in animals, apparently by inhibiting growth hormone and oxytocin secretion. Anticholinergic drugs can also reduce serum prolactin in nonnursing women. The prolactin level in a mother with established lactation may not affect her ability to breastfeed."
+  ],
+  [
+   "Drug Levels and Effects > Alternate Drugs to Consider",
+   "Baclofen, Carisoprodol, Cyclobenzaprine, Dantrolene"
   ]
  ]
 }

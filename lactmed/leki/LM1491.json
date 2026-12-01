@@ -4,22 +4,27 @@
  "synonimy": [
   "Bremelanotide",
   "Vyleesi",
-  "PT-141",
+  "Bremelanotida",
+  "Bremelanotidum",
+  "RefChem:58355",
+  "DTXCID701323799 PT-141",
   "UNII-6Y24O4F92S",
-  "6Y24O4F92S",
   "PT 141",
+  "PT-141",
+  "PT141",
+  "CHEBI:177849",
   "(3S,6S,9R,12S,15S,23S)-15-[[(2S)-2-acetamidohexanoyl]amino]-9-benzyl-6-[3-(diaminomethylideneamino)propyl]-12-(1H-imidazol-5-ylmethyl)-3-(1H-indol-3-ylmethyl)-2,5,8,11,14,17-hexaoxo-1,4,7,10,13,18-hexazacyclotricosane-23-carboxylic acid"
  ],
- "zaktualizowano": "2025-02-15",
+ "zaktualizowano": "2026-11-15",
  "url": "https://www.ncbi.nlm.nih.gov/books/n/lactmed/LM1491/",
  "sekcje": [
   [
    "Drug Levels and Effects > Summary of Use during Lactation",
-   "No information is available on the clinical use of bremelanotide during breastfeeding. Because bremelanotide is a cyclic peptide molecule with a molecular weight of 1025, the amount in milk is likely to be very low and absorption is unlikely because it is probably destroyed in the infant's gastrointestinal tract. Until more data become available, bremelanotide should be used with caution during breastfeeding, especially while nursing a newborn or preterm infant."
+   "Because of the very low levels of bremelanotide in breastmilk, amounts ingested by the infant are small and absorption is unlikely because it is probably destroyed in the infant’s gastrointestinal tract. Bremelanotide is not expected to cause adverse effects in breastfed infants."
   ],
   [
    "Drug Levels and Effects > Drug Levels",
-   "Maternal Levels. Relevant published information was not found as of the revision date.\nInfant Levels. Relevant published information was not found as of the revision date."
+   "Maternal Levels. The manufacturer reports a study in which 10 healthy lactating women between 10 days and 6 months postpartum were administered a single subcutaneous dose of 1.75 mg of bremelanotide. The mean total amount of bremelanotide present in breastmilk over 24 hours was estimated to be 0.000152 mg, which corresponds to a relative infant dose of 0.132% of the weight-adjusted maternal dose. The concentration of bremelanotide in breastmilk was not measurable (<1 mcg/L) at 24 hours after the dose in all milk samples.\nInfant Levels. Relevant published information was not found as of the revision date."
   ],
   [
    "Drug Levels and Effects > Effects in Breastfed Infants",

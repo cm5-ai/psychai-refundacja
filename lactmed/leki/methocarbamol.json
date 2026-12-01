@@ -33,12 +33,12 @@
   "NSC170960",
   "[2-hydroxy-3-(2-methoxyphenoxy)propyl] carbamate"
  ],
- "zaktualizowano": "2025-09-15",
+ "zaktualizowano": "2026-11-15",
  "url": "https://www.ncbi.nlm.nih.gov/books/n/lactmed/methocarbamol/",
  "sekcje": [
   [
    "Drug Levels and Effects > Summary of Use during Lactation",
-   "No information is available on the use of methocarbamol during breastfeeding. If a mother requires methocarbamol, it is not a reason to discontinue breastfeeding. Monitor the infant for sedation, poor feeding and poor weight gain."
+   "No information is available on the use of methocarbamol during breastfeeding. An alternate drug may be preferred. If a mother requires methocarbamol, it is not a reason to discontinue breastfeeding. Monitor the infant for sedation, poor feeding and poor weight gain."
   ],
   [
    "Drug Levels and Effects > Drug Levels",
@@ -51,6 +51,10 @@
   [
    "Drug Levels and Effects > Effects on Lactation and Breastmilk",
    "Relevant published information was not found as of the revision date."
+  ],
+  [
+   "Drug Levels and Effects > Alternate Drugs to Consider",
+   "Baclofen, Carisoprodol, Cyclobenzaprine, Dantrolene"
   ]
  ]
 }

@@ -4,16 +4,19 @@
  "synonimy": [
   "Magnesium aspartate",
   "UNII-R17X820ROL",
-  "Magnesium aspartate tetrahydrate",
+  "RefChem:800484",
   "R17X820ROL",
-  "7018-07-7"
+  "Magnesiocard",
+  "Magnaspartate",
+  "Magnesiocard",
+  "magnesium;bis((2S)-2-amino-4-hydroxy-4-oxobutanoate);tetrahydrate"
  ],
- "zaktualizowano": "2024-01-15",
+ "zaktualizowano": "2026-11-15",
  "url": "https://www.ncbi.nlm.nih.gov/books/n/lactmed/LM1306/",
  "sekcje": [
   [
    "Drug Levels and Effects > Summary of Use during Lactation",
-   "No information is available on the excretion of magnesium following magnesium aspartate during breastfeeding. However, other magnesium salts have been studied. Intravenous magnesium sulfate increases milk magnesium concentrations only slightly. Oral absorption of magnesium by the infant is poor, so maternal magnesium aspartate is not expected to affect the breastfed infant's serum magnesium. Magnesium aspartate supplementation during pregnancy might delay the onset of lactation, but it can be taken during breastfeeding and no special precautions are required."
+   "No information is available on the excretion of magnesium following magnesium aspartate during breastfeeding. However, other magnesium salts have been studied. Intravenous magnesium sulfate increases milk magnesium concentrations only slightly. Oral absorption of magnesium by the infant is poor, so maternal magnesium aspartate is not expected to affect the breastfed infant’s serum magnesium. Magnesium aspartate supplementation during pregnancy might delay the onset of lactation, but it can be taken during breastfeeding, and no special precautions are required."
   ],
   [
    "Drug Levels and Effects > Drug Levels",

@@ -1,0 +1,46 @@
+{
+ "id": "landiolol",
+ "tytul": "Landiolol",
+ "synonimy": [
+  "Landiolol",
+  "Rapiblyk",
+  "UNII-62NWQ924LH",
+  "SCHEMBL121446",
+  "orb1689917",
+  "CHEMBL1742466",
+  "GTPL13192",
+  "ONO1101",
+  "CHEBI:135809",
+  "EX-A7978",
+  "WHO 7516",
+  "RefChem:152225",
+  "DTXCID2080517",
+  "C07AB14",
+  "landiololum",
+  "[(4S)-2,2-dimethyl-1,3-dioxolan-4-yl]methyl 3-[4-[(2S)-2-hydroxy-3-[2-(morpholine-4-carbonylamino)ethylamino]propoxy]phenyl]propanoate"
+ ],
+ "zaktualizowano": "2026-11-15",
+ "url": "https://www.ncbi.nlm.nih.gov/books/n/lactmed/landiolol/",
+ "sekcje": [
+  [
+   "Drug Levels and Effects > Summary of Use during Lactation",
+   "No published information is available on the use landiolol during breastfeeding. Based on its physicochemical properties and extremely short half-life, landiolol would not be expected to cause any adverse effects in breastfed infants. Monitor the breastfed infant for bradycardia and other symptoms of beta blockade, such as lethargy, possibly caused by hypoglycemia."
+  ],
+  [
+   "Drug Levels and Effects > Drug Levels",
+   "Maternal Levels. Relevant published information was not found as of the revision date.\nInfant Levels. Relevant published information was not found as of the revision date."
+  ],
+  [
+   "Drug Levels and Effects > Effects in Breastfed Infants",
+   "Relevant published information was not found as of the revision date."
+  ],
+  [
+   "Drug Levels and Effects > Effects on Lactation and Breastmilk",
+   "Relevant published information was not found as of the revision date."
+  ],
+  [
+   "Drug Levels and Effects > Alternate Drugs to Consider",
+   "Propranolol, Labetalol, Metoprolol"
+  ]
+ ]
+}

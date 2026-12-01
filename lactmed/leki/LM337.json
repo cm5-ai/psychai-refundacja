@@ -22,11 +22,10 @@
   "Ba-34,647",
   "EINECS 214-486-9",
   "IPX 056",
-  "H789N3FKE8",
   "BRN 2104494",
   "4-amino-3-(4-chlorophenyl)butanoic acid"
  ],
- "zaktualizowano": "2024-10-15",
+ "zaktualizowano": "2026-11-15",
  "url": "https://www.ncbi.nlm.nih.gov/books/n/lactmed/LM337/",
  "sekcje": [
   [
@@ -39,11 +38,15 @@
   ],
   [
    "Drug Levels and Effects > Effects in Breastfed Infants",
-   "An infant was born after exposure to baclofen in utero. The mother was taking baclofen 10 mg twice daily plus clonazepam 1 mg orally twice daily and sustained-release oxycodone 50 mg daily in divided doses. The infant was breast fed and bottle fed while the mother continued taking baclofen. Neonatal withdrawal symptoms necessitated phenobarbital administration. The infant also received baclofen 0.5 mg/kg daily in 4 divided doses that was weaned and decreased by day 9 of life. Neurologic examination was normal at discharge on day 16 and at 6-weeks of age.\nA woman with spinal cord injury was taking baclofen 20 mg four daily during pregnancy and postpartum. After birth, the infant received an initial baclofen dosage of 0.1 mg/kg daily for 4 days, plus about 1/3 of the diet as breastmilk containing baclofen (about 0.016 mg/kg daily), followed by a daily decrease of 0.01 mg/kg daily until discontinuation of the baclofen on the 13th day of life. Breastmilk intake was eventually increased to 50% of the infant's diet. Daily assessment for neonatal abstinence syndrome (NAS) was performed using the modified Finnegan NAS scoring system. Of 82 modified Finnegan NAS scores obtained in the first 16 days of life, the mean score was 2. The maximum NAS score of 9 was observed on the 13th day of life. At no point were there three consecutive NAS scores of 8 or greater, indicating no need for further pharmacological intervention. The infant was discharged 3 days after the taper ended."
+   "An infant was born after exposure to baclofen in utero. The mother was taking baclofen 10 mg twice daily plus clonazepam 1 mg orally twice daily and sustained-release oxycodone 50 mg daily in divided doses. The infant was breast fed and bottle fed while the mother continued taking baclofen. Neonatal withdrawal symptoms necessitated phenobarbital administration. The infant also received baclofen 0.5 mg/kg daily in 4 divided doses that was weaned and decreased by day 9 of life. Neurologic examination was normal at discharge on day 16 and at 6-weeks of age.\nA woman with spinal cord injury was taking baclofen 20 mg four daily during pregnancy and postpartum. After birth, the infant received an initial baclofen dosage of 0.1 mg/kg daily for 4 days, plus about 1/3 of the diet as breastmilk containing baclofen (about 0.016 mg/kg daily), followed by a daily decrease of 0.01 mg/kg daily until discontinuation of the baclofen on the 13th day of life. Breastmilk intake was eventually increased to 50% of the infant’s diet. Daily assessment for neonatal abstinence syndrome (NAS) was performed using the modified Finnegan NAS scoring system. Of 82 modified Finnegan NAS scores obtained in the first 16 days of life, the mean score was 2. The maximum NAS score of 9 was observed on the 13th day of life. At no point were there three consecutive NAS scores of 8 or greater, indicating no need for further pharmacological intervention. The infant was discharged 3 days after the taper ended."
   ],
   [
    "Drug Levels and Effects > Effects on Lactation and Breastmilk",
    "Relevant published information was not found as of the revision date."
+  ],
+  [
+   "Drug Levels and Effects > Alternate Drugs to Consider",
+   "Carisoprodol, Cyclobenzaprine, Dantrolene"
   ]
  ]
 }

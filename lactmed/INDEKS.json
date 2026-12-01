@@ -1,10 +1,10 @@
 {
 "metadata": {
 "zrodlo": "Drugs and Lactation Database (LactMed), NICHD/NLM, NCBI Bookshelf NBK501922 — domena publiczna",
-"zrodlo_aktualizacja": "2026-10-22",
-"sha256_archiwum": "7ede21f401ed149689e23636e4ba85ac239bb632829c50db78c1cb66ecca956a",
-"stan_na_dzien": "2026-11-24",
-"wpisy": 1967,
+"zrodlo_aktualizacja": "2026-12-01",
+"sha256_archiwum": "c28232af8d2e3563b8fa939cd2f86e21eb7c46a7fa5fc78d7b4ebf487db4f6dc",
+"stan_na_dzien": "2026-12-02",
+"wpisy": 1974,
 "bledy": 9,
 "uwaga": "Tylko laktacja. Nie obejmuje ciąży ani planowania ciąży. Nie zastępuje oceny klinicznej."
 },
@@ -30,10 +30,11 @@
 {
 "id": "LM656",
 "tytul": "Abacavir",
-"zaktualizowano": "2025-07-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "Abacavir sulfate",
 "abacavir",
+"abacavirum",
 "Ziagen",
 "Epzicom",
 "Trizivir",
@@ -768,7 +769,7 @@
 {
 "id": "LM584",
 "tytul": "Alcohol",
-"zaktualizowano": "2026-10-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "alcohol",
 "ethanol",
@@ -1007,7 +1008,7 @@
 {
 "id": "alpelisib",
 "tytul": "Alpelisib",
-"zaktualizowano": "2025-03-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "Alpelisib",
 "Piqray",
@@ -1161,7 +1162,7 @@
 {
 "id": "amenamevir",
 "tytul": "Amenamevir",
-"zaktualizowano": "2026-09-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "Amenamevir",
 "Amenalief",
@@ -2060,12 +2061,14 @@
 {
 "id": "LM17",
 "tytul": "Aripiprazole",
-"zaktualizowano": "2026-04-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "Aripiprazole",
 "Abilify",
 "Abilitat",
 "Discmelt",
+"Opipza",
+"Aristada",
 "OPC 31",
 "OPC-31"
 ],
@@ -2310,6 +2313,18 @@
 "zaktualizowano": "2026-06-15",
 "synonimy": [],
 "plik": "leki/LM971.json"
+},
+{
+"id": "asundexian",
+"tytul": "Asundexian",
+"zaktualizowano": "2026-11-15",
+"synonimy": [
+"Asundexian",
+"Sunharbo",
+"XYWIPYBII",
+"RTJMM-IBGZPJMESA-N"
+],
+"plik": "leki/asundexian.json"
 },
 {
 "id": "atacicept",
@@ -2871,7 +2886,7 @@
 {
 "id": "LM337",
 "tytul": "Baclofen",
-"zaktualizowano": "2024-10-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "baclofen",
 "Lioresal",
@@ -2900,14 +2915,18 @@
 {
 "id": "LM589",
 "tytul": "Balsalazide",
-"zaktualizowano": "2025-12-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "Balsalazide sodium",
 "Colazal",
+"Colazide",
 "Balsalazida",
 "Balsalazido",
 "Balsalazidum",
-"P80AL8J7ZP"
+"P80AL8J7ZP",
+"balsalazine",
+"Balzide",
+"C17H13N3Na2O6"
 ],
 "plik": "leki/LM589.json"
 },
@@ -3442,6 +3461,19 @@
 "NK 02"
 ],
 "plik": "leki/LM759.json"
+},
+{
+"id": "bepirovirsen",
+"tytul": "Bepirovirsen",
+"zaktualizowano": "2026-11-15",
+"synonimy": [
+"bepirovirsen",
+"Hibsago",
+"IONIS HBVRX",
+"ISIS-GSK3RX",
+"Z87O6SM01N"
+],
+"plik": "leki/bepirovirsen.json"
 },
 {
 "id": "LM791",
@@ -4247,11 +4279,12 @@
 {
 "id": "LM1491",
 "tytul": "Bremelanotide",
-"zaktualizowano": "2025-02-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "Bremelanotide",
 "Vyleesi",
-"6Y24O4F92S"
+"Bremelanotida",
+"Bremelanotidum"
 ],
 "plik": "leki/LM1491.json"
 },
@@ -4680,7 +4713,7 @@
 {
 "id": "LM450",
 "tytul": "Bupivacaine",
-"zaktualizowano": "2024-10-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "bupivacaine",
 "Bupivacaina",
@@ -5181,7 +5214,7 @@
 {
 "id": "LM693",
 "tytul": "Cannabis",
-"zaktualizowano": "2026-10-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "Haschisch",
 "Marihuana",
@@ -5653,7 +5686,7 @@
 {
 "id": "LM340",
 "tytul": "Carisoprodol",
-"zaktualizowano": "2024-11-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "carisoprodol",
 "Carisoprodate",
@@ -6924,6 +6957,39 @@
 "plik": "leki/LM67.json"
 },
 {
+"id": "chlorzoxazone",
+"tytul": "Chlorzoxazone",
+"zaktualizowano": "2026-11-15",
+"synonimy": [
+"Chlorzoxazone",
+"Paraflex",
+"Strifon Forte",
+"Parafon Forte",
+"Chlorzoxazon",
+"Clorzoxazone",
+"Biomioran",
+"Myoflexine",
+"Escoflex",
+"Miotran",
+"Neoflex",
+"Solaxin",
+"Mioran",
+"Myoflexin",
+"Klorzoxazon",
+"Chloroxazone",
+"Chlorzoxazon",
+"Nyoflex",
+"Remofleks",
+"Lorzone",
+"Pathorysin",
+"chlorzoxazone",
+"Chlorzoxazonum",
+"Clorzoxazona",
+"5-chloro-3H-1,3-benzoxazol-2-one"
+],
+"plik": "leki/chlorzoxazone.json"
+},
+{
 "id": "LM1421",
 "tytul": "Chocolate",
 "zaktualizowano": "2024-08-15",
@@ -7453,7 +7519,7 @@
 {
 "id": "LM430",
 "tytul": "Clofazimine",
-"zaktualizowano": "2025-02-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "clofazimine",
 "Lamprene",
@@ -8211,7 +8277,7 @@
 {
 "id": "Covid_vaccines",
 "tytul": "COVID-19 Vaccines",
-"zaktualizowano": "2026-10-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "COVID-19 Vaccines",
 "SARS-Co-V2 vaccine",
@@ -8491,7 +8557,7 @@
 {
 "id": "LM517",
 "tytul": "Cyclobenzaprine",
-"zaktualizowano": "2026-01-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "cyclobenzaprine",
 "Amrix",
@@ -8866,16 +8932,15 @@
 {
 "id": "LM435",
 "tytul": "Dantrolene",
-"zaktualizowano": "2021-03-17",
+"zaktualizowano": "2026-11-17",
 "synonimy": [
 "dantrolene",
 "Dantroleno",
 "Dantrolenum",
 "Ryanodex",
-"Dantrolenum [INN-Latin]",
-"Dantroleno [INN-Spanish]",
-"F64QU97QCR",
-"Dantrolene [USAN:INN:BAN]"
+"Dantrium",
+"Revonto",
+"M03CA01"
 ],
 "plik": "leki/LM435.json"
 },
@@ -8983,6 +9048,17 @@
 "plik": "leki/LM1203.json"
 },
 {
+"id": "daraxonrasib",
+"tytul": "Daraxonrasib",
+"zaktualizowano": "2026-11-15",
+"synonimy": [
+"Daraxonrasib",
+"Rasonque",
+"RAS-IN-2"
+],
+"plik": "leki/daraxonrasib.json"
+},
+{
 "id": "LM840",
 "tytul": "Darbepoetin",
 "zaktualizowano": "2021-05-17",
@@ -9012,13 +9088,13 @@
 {
 "id": "LM651",
 "tytul": "Darunavir",
-"zaktualizowano": "2025-11-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "Darunavir",
 "Prezista",
 "Prezcobix",
 "Symtuza",
-"Darunavirum"
+"darunavirum"
 ],
 "plik": "leki/LM651.json"
 },
@@ -9543,6 +9619,17 @@
 "plik": "leki/deucravacitinib.json"
 },
 {
+"id": "deuruxolitinib",
+"tytul": "Deuruxolitinib",
+"zaktualizowano": "2024-08-15",
+"synonimy": [
+"Deuruxolitinib",
+"D8-ruxolitinib",
+"0CA0VSF91Y"
+],
+"plik": "leki/deuruxolitinib.json"
+},
+{
 "id": "LM86",
 "tytul": "Dexamethasone",
 "zaktualizowano": "2026-06-15",
@@ -9792,7 +9879,7 @@
 {
 "id": "LM349",
 "tytul": "Diazepam",
-"zaktualizowano": "2026-10-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "diazepam",
 "Valium",
@@ -10634,7 +10721,7 @@
 {
 "id": "LM1068",
 "tytul": "Dolutegravir",
-"zaktualizowano": "2026-07-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "Dolutegravir",
 "Juluca",
@@ -10806,7 +10893,7 @@
 {
 "id": "LM99",
 "tytul": "Doxorubicin",
-"zaktualizowano": "2025-03-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "doxorubicin",
 "Adriamycin",
@@ -11252,14 +11339,15 @@
 {
 "id": "LM644",
 "tytul": "Efavirenz",
-"zaktualizowano": "2025-07-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "Efavirenz",
 "Sustiva",
 "Atripla",
 "Symfi",
-"EFV",
-"Stocrin"
+"Stocrin",
+"Viraday",
+"EFV"
 ],
 "plik": "leki/LM644.json"
 },
@@ -11567,7 +11655,7 @@
 {
 "id": "LM657",
 "tytul": "Emtricitabine",
-"zaktualizowano": "2026-03-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "Emtricitabine",
 "Emtriva",
@@ -12163,7 +12251,7 @@
 {
 "id": "LM1470",
 "tytul": "Esketamine",
-"zaktualizowano": "2026-10-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "Esketamine",
 "Spravato",
@@ -12190,10 +12278,9 @@
 {
 "id": "LM289",
 "tytul": "Esmolol",
-"zaktualizowano": "2024-10-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
-"Esmolol",
-"esmololum",
+"EsmololBrevibloc",
 "C07AB09"
 ],
 "plik": "leki/LM289.json"
@@ -13109,7 +13196,7 @@
 {
 "id": "LM356",
 "tytul": "Fentanyl",
-"zaktualizowano": "2026-10-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "fentanyl",
 "Fentanil",
@@ -13669,18 +13756,24 @@
 {
 "id": "LM1085",
 "tytul": "Flunitrazepam",
-"zaktualizowano": "2024-01-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "flunitrazepam",
 "Narcozep",
 "Rohypnol",
 "Roipnol",
+"Rohipnol",
 "Primun",
-"Flunitrazepamum",
 "Fluninoc",
-"flunipam",
+"Flunitrazepamum",
+"Flunipam",
 "Silece",
-"Flunitrazepamum [INN-Latin]"
+"Hipnosedon",
+"Hypnodorm",
+"Flunita",
+"Fluscand",
+"Valsera",
+"Hypnor"
 ],
 "plik": "leki/LM1085.json"
 },
@@ -17866,7 +17959,7 @@
 {
 "id": "LM646",
 "tytul": "Lamivudine",
-"zaktualizowano": "2025-12-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "lamivudine",
 "Epivir",
@@ -17917,11 +18010,24 @@
 "plik": "leki/LM1414.json"
 },
 {
+"id": "landiolol",
+"tytul": "Landiolol",
+"zaktualizowano": "2026-11-15",
+"synonimy": [
+"Landiolol",
+"Rapiblyk",
+"C07AB14",
+"landiololum"
+],
+"plik": "leki/landiolol.json"
+},
+{
 "id": "LM927",
 "tytul": "Lanolin",
-"zaktualizowano": "2026-09-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
-"Lanisoh",
+"Lanolin",
+"Lansinoh",
 "Lanoprodine",
 "Alapurin",
 "Clearlan",
@@ -17944,8 +18050,7 @@
 "Agnin",
 "Lanum",
 "Anhydrous lanum",
-"Dewaxed lanolin",
-"Amber lanolin"
+"Dewaxed lanolin"
 ],
 "plik": "leki/LM927.json"
 },
@@ -18489,7 +18594,7 @@
 {
 "id": "LM462",
 "tytul": "Levodopa",
-"zaktualizowano": "2026-02-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "levodopa",
 "L-dopa",
@@ -18522,7 +18627,7 @@
 {
 "id": "LM157",
 "tytul": "Levofloxacin",
-"zaktualizowano": "2025-12-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "levofloxacin",
 "Levaquin",
@@ -18742,11 +18847,14 @@
 {
 "id": "LM797",
 "tytul": "Linezolid",
-"zaktualizowano": "2024-07-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "linezolid",
 "Zyvox",
 "Zivoxid",
+"Zyvoxam",
+"Zyvoxa",
+"Linezolidum",
 "ISQ9I6J12J"
 ],
 "plik": "leki/LM797.json"
@@ -19093,15 +19201,19 @@
 {
 "id": "LM1084",
 "tytul": "Lormetazepam",
-"zaktualizowano": "2024-01-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "Lormetazepam",
+"Loramet",
+"Loretam",
 "Methyllorazepam",
 "Noctamid",
+"Ergocalm",
+"Noctamide",
+"Dormagen",
 "N-Methyllorazepam",
 "Lormetazepamum",
-"Lormetazepamum [INN-Latin]",
-"Lormetazepam [USAN:INN:BAN:JAN]"
+"Chlorotemazepam"
 ],
 "plik": "leki/LM1084.json"
 },
@@ -19368,10 +19480,12 @@
 {
 "id": "LM1306",
 "tytul": "Magnesium Aspartate",
-"zaktualizowano": "2024-01-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "Magnesium aspartate",
-"Magnesium aspartate tetrahydrate"
+"Magnesiocard",
+"Magnaspartate",
+"Magnesiocard"
 ],
 "plik": "leki/LM1306.json"
 },
@@ -19595,7 +19709,7 @@
 {
 "id": "LM978",
 "tytul": "Marine Oils",
-"zaktualizowano": "2026-10-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "Promega",
 "Lovaza",
@@ -20051,33 +20165,32 @@
 {
 "id": "LM169",
 "tytul": "Mercaptopurine",
-"zaktualizowano": "2024-02-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "6-Mercaptopurine",
 "mercaptopurine",
 "Mercapurin",
 "Purinethol",
+"Purixan",
 "Mercaleukin",
 "Leukerin",
 "Leupurin",
 "6-Thiopurine",
 "Ismipur",
 "Puri-Nethol",
-"6-Thioxopurine",
 "Mern",
-"6-Mercaptopurin",
-"6-Purinethiol",
-"6-Thiohypoxanthine",
 "Mercaptopurina",
 "Mercaptopurinum",
-"Purine-6-thiol",
 "Mercaptopurin",
 "Merkaptopuryna",
 "Xaluprine",
-"3H-Purine-6-thiol",
 "6-Merkaptopurin",
-"Hypoxanthine, thio-",
-"Purine-6-thione"
+"6-MP",
+"6 MP",
+"Mercaptopurin [German]",
+"Merkaptopuryna [Polish]",
+"6-Merkaptopurin [Czech]",
+"3,7-dihydropurine-6-thione"
 ],
 "plik": "leki/LM169.json"
 },
@@ -20100,12 +20213,11 @@
 {
 "id": "LM443",
 "tytul": "Mesalamine",
-"zaktualizowano": "2026-01-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "5-Aminosalicylic acid",
 "mesalamine",
 "mesalazine",
-"5-Amino-2-hydroxybenzoic acid",
 "Pentasa",
 "Claversal",
 "Asacol",
@@ -20117,16 +20229,13 @@
 "Apriso",
 "Mesalazina",
 "Mesalazinum",
-"sfRowasa",
 "5-ASA",
 "Pentacol",
 "Asacol HD",
 "p-Aminosalicylsaeure",
 "Delzicol",
-"Mesalazinum [Latin]",
-"Mesalazina [Spanish]",
-"Benzoic acid, 5-amino-2-hydroxy-",
-"p-Aminosalicylsaeure [German]"
+"p-Aminosalicylsaeure [German]",
+"5-amino-2-hydroxybenzoic acid"
 ],
 "plik": "leki/LM443.json"
 },
@@ -20187,7 +20296,7 @@
 {
 "id": "LM173",
 "tytul": "Metformin",
-"zaktualizowano": "2026-08-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "metformin",
 "Metiguanide",
@@ -20425,7 +20534,7 @@
 {
 "id": "methocarbamol",
 "tytul": "Methocarbamol",
-"zaktualizowano": "2025-09-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "Methocarbamol",
 "Robaxin",
@@ -21066,6 +21175,21 @@
 "SBKZGLWZGZQVHA-INIZCTEOSA-N"
 ],
 "plik": "leki/milsaperidone.json"
+},
+{
+"id": "miltefosine",
+"tytul": "Miltefosine",
+"zaktualizowano": "2026-11-15",
+"synonimy": [
+"Miltefosine",
+"Impavido",
+"Miltex",
+"Miltefos",
+"Miltefosina",
+"Miltefosinum",
+"miltefosine"
+],
+"plik": "leki/miltefosine.json"
 },
 {
 "id": "LM966",
@@ -22357,7 +22481,7 @@
 {
 "id": "LM1086",
 "tytul": "Nitrazepam",
-"zaktualizowano": "2024-01-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "nitrazepam",
 "Benzalin",
@@ -22841,7 +22965,7 @@
 {
 "id": "LM1313",
 "tytul": "Ocrelizumab",
-"zaktualizowano": "2026-10-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "Ocrelizumab",
 "Ocrevus",
@@ -22919,7 +23043,7 @@
 {
 "id": "LM205",
 "tytul": "Olanzapine",
-"zaktualizowano": "2026-04-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "olanzapine",
 "Zyprexa",
@@ -22927,6 +23051,7 @@
 "Zalasta",
 "Symbyax",
 "Zypadhera",
+"Weltruza",
 "samidorphan",
 "Lybalvi",
 "ALKS 33",
@@ -23040,18 +23165,14 @@
 {
 "id": "LM444",
 "tytul": "Olsalazine",
-"zaktualizowano": "2025-12-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "Olsalazine",
 "Olsalazina",
 "Olsalazinum",
 "Azodisal",
 "Rasal",
-"Dipentium",
-"ULS5I8J03O",
-"Salicylic acid, 5,5'-azodi-",
-"3,3'-Azobis(6-hydroxybenzoic acid)",
-"Benzoic acid, 3,3'-azobis(6-hydroxy-"
+"Dipentium"
 ],
 "plik": "leki/LM444.json"
 },
@@ -23320,50 +23441,53 @@
 {
 "id": "ornidazole",
 "tytul": "Ornidazole",
-"zaktualizowano": "2023-12-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "Ornidazole",
 "Tiberal",
-"Ornidazolum",
+"Ornidal",
 "Madelen",
-"Ornidazol",
-"62XCK0G93T",
-"Ornidal"
+"Tinerol",
+"Danubial",
+"Kolpicid",
+"Betiral",
+"Biteral",
+"Ornidal",
+"Tibal",
+"Ornidazolum",
+"Ornidazol"
 ],
 "plik": "leki/ornidazole.json"
 },
 {
 "id": "orphenadrine",
 "tytul": "Orphenadrine",
-"zaktualizowano": "2024-08-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "Orphenadrine Citrate",
 "Biorphen",
 "Norflex",
 "Norgesic Forte",
+"Mialgin",
 "Orphengesic Forte",
 "Brocadisipal",
 "Disipal",
-"o-Methyldiphenhydramine",
-"o-Monomethyldiphenhydramine",
-"Orfenadrina",
-"Orphenadinum",
-"Orphenadrin"
+"Brocasipal",
+"M03BC01",
+"N04AB02"
 ],
 "plik": "leki/orphenadrine.json"
 },
 {
 "id": "LM605",
 "tytul": "Oseltamivir",
-"zaktualizowano": "2024-02-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "oseltamivir",
 "Tamiflu",
 "Tamvir",
-"Tamiflu-Free",
 "ebilfumin",
-"Oseltamivir [INN:BAN]",
-"20O93L6F9H"
+"Agucort"
 ],
 "plik": "leki/LM605.json"
 },
@@ -23709,7 +23833,7 @@
 {
 "id": "LM602",
 "tytul": "Oxytocin",
-"zaktualizowano": "2026-08-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "Oxytocin",
 "Pitocin",
@@ -27223,7 +27347,7 @@
 {
 "id": "RSV_vaccine",
 "tytul": "Respiratory Syncytial Virus Vaccine",
-"zaktualizowano": "2026-05-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "Respiratory Syncytial Virus Vaccine",
 "Abrysvo",
@@ -27450,18 +27574,15 @@
 {
 "id": "LM705",
 "tytul": "Rifapentine",
-"zaktualizowano": "2022-05-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
-"RIFAPENTINE",
+"Rifapentine",
 "Priftin",
 "Cyclopentylrifampicin",
 "Rifapentina",
 "Rifapentinum",
 "Rifamycin AF/ACPP",
-"Rifapentinum [Latin]",
-"Rifapentina [Spanish]",
 "KTC 1",
-"Rifapentine [USAN:INN:BAN]",
 "R 77-3"
 ],
 "plik": "leki/LM705.json"
@@ -27646,16 +27767,6 @@
 "plik": "leki/LM240.json"
 },
 {
-"id": "deuruxolitinib",
-"tytul": "Ritlecitinib",
-"zaktualizowano": "2025-08-15",
-"synonimy": [
-"Ritlecitinib",
-"ritlecitinibum"
-],
-"plik": "leki/deuruxolitinib.json"
-},
-{
 "id": "ritlecitinib",
 "tytul": "Ritlecitinib",
 "zaktualizowano": "2023-11-15",
@@ -27669,7 +27780,7 @@
 {
 "id": "LM650",
 "tytul": "Ritonavir",
-"zaktualizowano": "2026-09-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "ritonavir",
 "Norvir",
@@ -27823,14 +27934,15 @@
 {
 "id": "LM628",
 "tytul": "Ropinirole",
-"zaktualizowano": "2024-02-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "ropinirole",
 "ropinirol",
 "ReQuip",
 "Ropinirolum",
-"Ropinirolum [INN-Latin]",
-"Ropinirol [INN-Spanish]"
+"Ropitor",
+"Clevor",
+"Narapin"
 ],
 "plik": "leki/LM628.json"
 },
@@ -27879,7 +27991,7 @@
 {
 "id": "LM733",
 "tytul": "Rotavirus Vaccines",
-"zaktualizowano": "2025-03-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "Rotarix",
 "Rotateq",
@@ -29644,7 +29756,7 @@
 {
 "id": "sucroferric_OOH",
 "tytul": "Sucroferric Oxyhydroxide",
-"zaktualizowano": "2024-01-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "Sucroferric oxyhydroxide",
 "Saccharated ferric oxide",
@@ -29772,7 +29884,7 @@
 {
 "id": "LM442",
 "tytul": "Sulfasalazine",
-"zaktualizowano": "2025-12-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "sulfasalazine",
 "Azulfidine",
@@ -29785,20 +29897,20 @@
 "Azopyrin",
 "Sulcolon",
 "Accucol",
+"Benzosulfa",
+"Sulcolon",
+"Asulfidine",
+"Azopyrine",
+"Accucol",
+"Salisulf",
+"Reupirin",
+"w-t Sasp oral",
+"Colo-Pleon",
 "Salazopiridazin",
 "Benzosulfa",
 "Azopyrine",
 "Reupirin",
-"Salisulf",
-"Colo-Pleon",
-"Sulfasalazina",
-"Sulfasalazinum",
-"Rorasul",
-"Salazosulfapyridin",
-"Azosulfidin",
-"Salazosulfapiridina",
-"Salazosulfapyridinum",
-"SASP"
+"Salisulf"
 ],
 "plik": "leki/LM442.json"
 },
@@ -30312,6 +30424,17 @@
 "Tavaborole [USAN:INN]"
 ],
 "plik": "leki/LM1154.json"
+},
+{
+"id": "tavapadon",
+"tytul": "Tavapadon",
+"zaktualizowano": "2026-11-15",
+"synonimy": [
+"Tavapadon",
+"Juvmo",
+"tavapadonum"
+],
+"plik": "leki/tavapadon.json"
 },
 {
 "id": "LM1101",
@@ -30917,7 +31040,7 @@
 {
 "id": "tenofovir_alafenam",
 "tytul": "Tenofovir Alafenamide",
-"zaktualizowano": "2026-08-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "Tenofovir alafenamide",
 "Tenofovir alafenamida",
@@ -30934,7 +31057,7 @@
 {
 "id": "LM658",
 "tytul": "Tenofovir Disoproxil Fumarate",
-"zaktualizowano": "2026-10-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "Tenofovir Disoproxil Fumarate",
 "tenofovirum",
@@ -31813,7 +31936,7 @@
 {
 "id": "tizanidine",
 "tytul": "Tizanidine",
-"zaktualizowano": "2025-09-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "Tizanidine",
 "Zanaflex",
@@ -32212,9 +32335,10 @@
 {
 "id": "LM828",
 "tytul": "Tranexamic Acid",
-"zaktualizowano": "2026-06-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "tranexamic acid",
+"TXA",
 "Tranexamsaeure",
 "Cyklokapron",
 "Amstat",
@@ -32237,8 +32361,7 @@
 "Exacyl",
 "Hexapromin",
 "Transamlon",
-"Hexatron",
-"Spiramin"
+"Hexatron"
 ],
 "plik": "leki/LM828.json"
 },
@@ -32689,7 +32812,7 @@
 {
 "id": "LM769",
 "tytul": "Trihexyphenidyl",
-"zaktualizowano": "2024-02-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "trihexyphenidyl",
 "Benzhexol",
@@ -32699,12 +32822,13 @@
 "Benzhexolum",
 "Trihexifenidilo",
 "Trihexyphenidylum",
-"Sedrena (free base)",
-"Trihexifenidilo [INN-Spanish]",
-"Trihexyphenidyle [INN-French]",
-"Trihexyphenidylum [INN-Latin]",
-"Trihexyphenidyl [INN:BAN]",
-"6RC5V8B7PO"
+"Sedrena",
+"Pacitane",
+"Pargitan",
+"ApoTrihex",
+"Atan",
+"Apo Trihex",
+"Apo-Trihex"
 ],
 "plik": "leki/LM769.json"
 },
@@ -34035,11 +34159,13 @@
 {
 "id": "voclosporin",
 "tytul": "Voclosporin",
-"zaktualizowano": "2023-12-15",
+"zaktualizowano": "2026-11-15",
 "synonimy": [
 "Voclosporin",
 "Lupkynis",
-"Luveniq"
+"Luveniq",
+"Voclera",
+"Vaclosporine"
 ],
 "plik": "leki/voclosporin.json"
 },

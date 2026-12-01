@@ -1,0 +1,45 @@
+{
+ "id": "tavapadon",
+ "tytul": "Tavapadon",
+ "synonimy": [
+  "Tavapadon",
+  "Juvmo",
+  "tavapadonum",
+  "PF-06649751",
+  "RefChem:187544",
+  "CVL-751",
+  "UNII-PT4P8MJP8L",
+  "orb1307698",
+  "CHEMBL3697617",
+  "SCHEMBL16334991",
+  "SCHEMBL29603955",
+  "SCHEMBL30730655",
+  "GTPL13372",
+  "DTXSID301337071",
+  "EX-A3416",
+  "MFCD32669809",
+  "s2835",
+  "AKOS040742684",
+  "1,5-dimethyl-6-[2-methyl-4-[[3-(trifluoromethyl)-2-pyridinyl]oxy]phenyl]pyrimidine-2,4-dione"
+ ],
+ "zaktualizowano": "2026-11-15",
+ "url": "https://www.ncbi.nlm.nih.gov/books/n/lactmed/tavapadon/",
+ "sekcje": [
+  [
+   "Drug Levels and Effects > Summary of Use during Lactation",
+   "No information is available on the use of tavapadon during breastfeeding. Because tavapadon is 93% bound to plasma proteins, the amount in milk is likely to be low. Although dopamine D2 agonists can decrease serum prolactin and potentially decrease milk production, tavapadon is selective for the D1 and D5 receptors, so unlikely to affect serum prolactin. If a mother requires tavapadon, it is not a reason to discontinue breastfeeding."
+  ],
+  [
+   "Drug Levels and Effects > Drug Levels",
+   "Maternal Levels. Relevant published information was not found as of the revision date.\nInfant Levels. Relevant published information was not found as of the revision date."
+  ],
+  [
+   "Drug Levels and Effects > Effects in Breastfed Infants",
+   "Relevant published information was not found as of the revision date."
+  ],
+  [
+   "Drug Levels and Effects > Effects on Lactation and Breastmilk",
+   "Relevant published information was not found as of the revision date."
+  ]
+ ]
+}

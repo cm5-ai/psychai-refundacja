@@ -1,0 +1,46 @@
+{
+ "id": "miltefosine",
+ "tytul": "Miltefosine",
+ "synonimy": [
+  "Miltefosine",
+  "Impavido",
+  "Miltex",
+  "Miltefos",
+  "Miltefosina",
+  "Miltefosinum",
+  "miltefosine",
+  "UNII-53EY29W7EC",
+  "NSC-605583",
+  "DTXSID7045942",
+  "NSC-758968",
+  "DTXCID5025942",
+  "D18506",
+  "D 18506",
+  "D-18506",
+  "CHEBI:75283",
+  "RefChem:55645",
+  "NSC605583",
+  "MFCD00133396",
+  "hexadecyl 2-(trimethylazaniumyl)ethyl phosphate"
+ ],
+ "zaktualizowano": "2026-11-15",
+ "url": "https://www.ncbi.nlm.nih.gov/books/n/lactmed/miltefosine/",
+ "sekcje": [
+  [
+   "Drug Levels and Effects > Summary of Use during Lactation",
+   "No information is available on the clinical use of miltefosine during breastfeeding. Because miltefosine is 98% bound to plasma proteins, the amount in milk is likely to be low. However, its half-life is estimated to be about one month, so it might accumulate in the infant. According to the manufacturer, breastfeeding is not recommended during treatment with miltefosine and for 5 months after the last dose."
+  ],
+  [
+   "Drug Levels and Effects > Drug Levels",
+   "Maternal Levels. Relevant published information was not found as of the revision date.\nInfant Levels. Relevant published information was not found as of the revision date."
+  ],
+  [
+   "Drug Levels and Effects > Effects in Breastfed Infants",
+   "Relevant published information was not found as of the revision date."
+  ],
+  [
+   "Drug Levels and Effects > Effects on Lactation and Breastmilk",
+   "Relevant published information was not found as of the revision date."
+  ]
+ ]
+}

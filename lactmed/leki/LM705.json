@@ -2,41 +2,32 @@
  "id": "LM705",
  "tytul": "Rifapentine",
  "synonimy": [
-  "RIFAPENTINE",
+  "Rifapentine",
   "Priftin",
   "Cyclopentylrifampicin",
   "Rifapentina",
   "Rifapentinum",
   "Rifamycin AF/ACPP",
-  "Rifapentinum [Latin]",
-  "Rifapentina [Spanish]",
-  "Antibiotic DL 473IT",
   "KTC 1",
   "UNII-XJM390A33U",
-  "XJM390A33U",
-  "61379-65-5",
   "MDL 473",
-  "Rifapentine [USAN:INN:BAN]",
   "DL 473",
   "DRG-0283",
   "EINECS 262-743-9",
   "R 77-3",
   "R-773",
-  "3-(((4-Cyclopentyl-1-piperazinyl)imino)methyl)rifamycin",
-  "3-(4-Cyclopentyl-1-piperazinyl)iminomethylrifamycin SV",
-  "3-(N-(4-Cyclopentyl-1-piperazinyl)formimidoyl)rifamycin",
-  "Rifamycin, 3-(((4-cyclopentyl-1-piperazinyl)imino)methyl)-"
+  "[(7S,9E,11S,12R,13S,14R,15R,16R,17S,18S,19E,21Z)-26-[(E)-(4-cyclopentylpiperazin-1-yl)iminomethyl]-2,15,17,27,29-pentahydroxy-11-methoxy-3,7,12,14,16,18,22-heptamethyl-6,23-dioxo-8,30-dioxa-24-azatetracyclo[23.3.1.14,7.05,28]triaconta-1(29),2,4,9,19,21,25,27-octaen-13-yl] acetate"
  ],
- "zaktualizowano": "2022-05-15",
+ "zaktualizowano": "2026-11-15",
  "url": "https://www.ncbi.nlm.nih.gov/books/n/lactmed/LM705/",
  "sekcje": [
   [
    "Drug Levels and Effects > Summary of Use during Lactation",
-   "The amount of rifapentine and its metabolite in milk is insufficient to treat tuberculosis in the breastfed infant. The Centers for Disease Control and Prevention and other professional organizations state that breastfeeding should not be discouraged in women taking rifapentine. Monitor the infant for signs of liver toxicity. Breastmilk may be stained a red-orange color."
+   "The amount of rifapentine and its metabolite in milk are low and insufficient to treat tuberculosis in the breastfed infant. The Centers for Disease Control and Prevention and other professional organizations state that breastfeeding should not be discouraged in women taking rifapentine. Monitor the infant for signs of liver toxicity. Breastmilk may be stained a red-orange color."
   ],
   [
    "Drug Levels and Effects > Drug Levels",
-   "Rifapentine is metabolized to 25-O-desacetylrifapentine, which has about half the in vitro activity of rifapentine against M. tuberculosis. 25-O-desacetylrifapentine has a longer half-life and accumulates over time, increasing its antimycobacterial impact.\nMaternal Levels. In a study of pregnant and postpartum women with latent tuberculosis infection, participants received 12 directly observed once-weekly doses of rifapentine 900 mg, isoniazid 900 mg, and pyridoxine 25 to 100 mg. In 22 women who donated milk samples, the average rifapentine milk concentrations were about 280 mcg/L at 3 hours after the first dose, 533 mcg/L at 6 hours after the second dose and 293 mcg/L at 24 hours after the last dose. The average 25-O-desacetylrifapentine milk concentrations were about 67 mcg/L at 3 hours after the first dose, 180 mcg/L at 6 hours after the second dose and 360 mcg/L at 24 hours after the last dose.\nInfant Levels. Relevant published information was not found as of the revision date."
+   "Rifapentine is metabolized to 25-O-desacetylrifapentine, which has about half the in vitro activity of rifapentine against M. tuberculosis. 25-O-desacetylrifapentine has a longer half-life and accumulates over time, increasing its antimycobacterial impact.\nMaternal Levels. In a study of pregnant and postpartum women with latent tuberculosis infection, participants received 12 directly observed once-weekly doses of rifapentine 900 mg, isoniazid 900 mg, and pyridoxine 25 to 100 mg. In 22 women who donated milk samples, the average rifapentine milk concentrations were about 280 mcg/L at 3 hours after the first dose, 533 mcg/L at 6 hours after the second dose and 293 mcg/L at 24 hours after the last dose. The average 25-O-desacetylrifapentine milk concentrations were about 67 mcg/L at 3 hours after the first dose, 180 mcg/L at 6 hours after the second dose and 360 mcg/L at 24 hours after the last dose.\nWomen with HIV and tuberculosis infections were given 900 mg isoniazid and 900 mg rifapentine weekly for 3 months. Twenty-two women agreed to provide breastmilk samples during the first week postpartum at 3 hours after a dose, during the second week postpartum at 6 hours after a dose, and 24 hours after the last dose. All dose administrations were directly observed. Milk concentrations of rifapentine ranged from 0.011 to 1.18 mg/L and concentrations of the weakly active metabolite, desacetylrifapentine, ranged from 0.007 to 0.573 mg/L. The highest concentrations of rifapentine occurred at 6 hours after a dose, while the highest concentrations of its metabolite occurred at 24 hours after a dose. A subsequently developed computer model projected an average peak milk rifapentine concentration at steady-state would be <0.6 mg/L. The authors estimated an average RID of rifapentine to be 1.57%. The average infant dose was estimated to be <1 mg. Compared to the recommended dose of 75 mg of rifapentine for infants are under 3 months of age weighing 3 to 5.9 kg, the amounts in milk are considered to be low.\nInfant Levels. Seven infants whose mothers were taking 900 mg rifapentine weekly and breastfeeding had their serum concentrations measured within the first three days of life if the mother’s most recent dose was within 72 hours of the blood draw. Rifapentine concentrations ranged from 0.972 to 4.37 mg/L and desacetylrifapentine plasma concentrations ranged from 3.62 to 8.97 mg/L."
   ],
   [
    "Drug Levels and Effects > Effects in Breastfed Infants",

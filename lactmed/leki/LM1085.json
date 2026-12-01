@@ -6,13 +6,18 @@
   "Narcozep",
   "Rohypnol",
   "Roipnol",
+  "Rohipnol",
   "Primun",
-  "Flunitrazepamum",
   "Fluninoc",
-  "flunipam",
+  "Flunitrazepamum",
+  "Flunipam",
   "Silece",
-  "Flunitrazepamum [INN-Latin]",
-  "1622-62-4",
+  "Hipnosedon",
+  "Hypnodorm",
+  "Flunita",
+  "Fluscand",
+  "Valsera",
+  "Hypnor",
   "CCRIS 5287",
   "UNII-620X0222FQ",
   "HSDB 6960",
@@ -21,20 +26,15 @@
   "EINECS 216-597-8",
   "RO54200",
   "BRN 0702691",
-  "620X0222FQ",
-  "1-Methyl-7-nitro-5-(2-fluorophenyl)-3H-1,4-benzodiazepin-2(1H)-one",
-  "2H-1,4-Benzodiazepin-2-one, 5-(2-fluorophenyl)-1,3-dihydro-1-methyl-7-nitro-",
-  "5-(o-Fluorophenyl)-1,3-dihydro-1-methyl-7-nitro-2H-1,4-benzodiazepin-2-one",
   "5-24-04-00350 (Beilstein Handbook Reference)",
-  "1,3-Dihydro-5-(o-fluorophenyl)-1-methyl-7-nitro-2H-1,4-benzodiazepin-2-one",
-  "2h-1,4-benzodiazepin-2-one, 1,3-dihydro-5-(2-fluorophenyl)-1-methyl-7-nitro-"
+  "5-(2-fluorophenyl)-1-methyl-7-nitro-3H-1,4-benzodiazepin-2-one"
  ],
- "zaktualizowano": "2024-01-15",
+ "zaktualizowano": "2026-11-15",
  "url": "https://www.ncbi.nlm.nih.gov/books/n/lactmed/LM1085/",
  "sekcje": [
   [
    "Drug Levels and Effects > Summary of Use during Lactation",
-   "Flunitrazepam is not approved for marketing in the United States by the U.S. Food and Drug Administration. It is excreted into breastmilk and, because of its long half-life of about 20 hours, it may accumulate in the serum of breastfed infants with repeated doses. Other agents are preferred, especially while nursing a newborn or preterm infant. If flunitrazepam is used long-term, monitor the infant for sedation, poor feeding and poor weight gain. After a single dose of flunitrazepam, as for sedation before a procedure, there is usually no need to wait to resume breastfeeding, although with a newborn or preterm infant, a cautious approach would be to wait a period of 6 to 8 hours before resuming nursing."
+   "Flunitrazepam is not approved for marketing in the United States by the U.S. Food and Drug Administration. It is excreted into breastmilk, and because of its long half-life of about 20 hours, it may accumulate in the serum of breastfed infants with repeated doses. Other agents are preferred, especially while nursing a newborn or preterm infant. If flunitrazepam is used long-term, monitor the infant for sedation, poor feeding and poor weight gain. After a single dose of flunitrazepam, as for sedation before a procedure, there is usually no need to wait to resume breastfeeding, although with a newborn or preterm infant, a cautious approach would be to wait a period of 6 to 8 hours before resuming nursing."
   ],
   [
    "Drug Levels and Effects > Drug Levels",

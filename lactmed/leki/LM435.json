@@ -6,24 +6,24 @@
   "Dantroleno",
   "Dantrolenum",
   "Ryanodex",
-  "Dantrolenum [INN-Latin]",
-  "Dantroleno [INN-Spanish]",
+  "Dantrium",
+  "Revonto",
   "UNII-F64QU97QCR",
-  "F64QU97QCR",
-  "Dantrolene [USAN:INN:BAN]",
   "HSDB 3050",
-  "7261-97-4",
   "EINECS 230-684-8",
   "F-368",
   "BRN 0705189",
-  "1-((5-(p-Nitrophenyl)furfurylidene)amino)hydantoin",
-  "F 368",
-  "Hydantoin, 1-((5-(p-nitrophenyl)furfurylidene)amino)-",
-  "5-24-05-00226 (Beilstein Handbook Reference)",
-  "1-(((5-(4-Nitrophenyl)-2-furanyl)methylene)amino)-2,4-imidazolidinedione",
-  "2,4-Imidazolidinedione, 1-(((5-(4-nitrophenyl)-2-furanyl)methylene)amino)-"
+  "14663-23-1",
+  "CHEBI:4317",
+  "DTXSID7022881",
+  "RefChem:57723",
+  "DTXCID602881",
+  "M03CA01",
+  "NSC-227402",
+  "NSC-26404",
+  "1-[(E)-[5-(4-nitrophenyl)furan-2-yl]methylideneamino]imidazolidine-2,4-dione"
  ],
- "zaktualizowano": "2021-03-17",
+ "zaktualizowano": "2026-11-17",
  "url": "https://www.ncbi.nlm.nih.gov/books/n/lactmed/LM435/",
  "sekcje": [
   [
@@ -44,7 +44,7 @@
   ],
   [
    "Drug Levels and Effects > Alternate Drugs to Consider",
-   "Baclofen"
+   "Baclofen, Carisoprodol, Cyclobenzaprine"
   ]
  ]
 }

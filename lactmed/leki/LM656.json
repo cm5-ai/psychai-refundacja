@@ -4,18 +4,22 @@
  "synonimy": [
   "Abacavir sulfate",
   "abacavir",
+  "abacavirum",
   "Ziagen",
   "Epzicom",
   "Trizivir",
   "Triumeq",
   "1592U89 sulfate",
-  "UNII-J220T4J9Q2",
+  "UNII- WR2TIP26VS",
   "HSDB 7154",
-  "J220T4J9Q2",
-  "1592U89",
+  "NSC-742406",
+  "RefChem:551202",
+  "DTXCID601478426",
+  "DTXSID4046444",
+  "CHEBI:421707",
   "[(1S,4R)-4-[2-amino-6-(cyclopropylamino)purin-9-yl]cyclopent-2-en-1-yl]methanol"
  ],
- "zaktualizowano": "2025-07-15",
+ "zaktualizowano": "2026-11-15",
  "url": "https://www.ncbi.nlm.nih.gov/books/n/lactmed/LM656/",
  "sekcje": [
   [
@@ -24,14 +28,14 @@
   ],
   [
    "Drug Levels and Effects > Drug Levels",
-   "Maternal Levels. Fifteen women had been taking abacavir 300 mg twice daily for 53 to 182 days as part of a 3-drug combination that included zidovudine and lamivudine. Breastmilk samples were collected at just before a dose at a median of 1 month postpartum. Whole breastmilk levels contained a median of 0.057 mg/L of abacavir, which was a median of 85% of maternal blood levels.\nFive mothers taking abacavir 600 mg once daily provided 11 milk samples at a median of 12.8 hours after a dose. The median drug concentration in milk was 91 mcg/L, which resulted in an estimated infant dosage of 10 mcg/kg daily and a relative infant dose of 0.34% of the maternal weight-adjusted dosage.\nInfant Levels. Nine infants were breastfed either partially or exclusively by their mothers who had been taking abacavir 300 mg twice daily for 53 to 182 days as part of a 3-drug combination that included zidovudine and lamivudine. Infant blood was collected at a median of 1 month postpartum 11 to 17 hours after the mothers previous dose, and at a median of 1 hour (range 6 minutes to 35 hours) after the last breastfeeding. Eight of 9 infants studied had undetectable (<16 mcg/L) plasma abacavir levels.\nInfants were breastfed by mothers taking abacavir 600 mg once daily, although the extent of breastfeeding was not sated. Infant serum concentrations taken between 11 and 18 hours after maternal drug intake at 1 month of age ranged from 1 to 49 mcg/L."
+   "Maternal Levels. Fifteen women had been taking abacavir 300 mg twice daily for 53 to 182 days as part of a 3-drug combination that included zidovudine and lamivudine. Breastmilk samples were collected at just before a dose at a median of 1 month postpartum. Whole breastmilk levels contained a median of 0.057 mg/L of abacavir, which was a median of 85% of maternal blood levels.\nFive mothers taking abacavir 600 mg once daily provided 11 milk samples at a median of 12.8 hours after a dose. The median drug concentration in milk was 91 mcg/L, which resulted in an estimated infant dosage of 10 mcg/kg daily and a relative infant dose of 0.34% of the maternal weight-adjusted dosage.\nFive women taking abacavir for HIV infections provided 11 samples of milk for analysis. Mothers were all at least 2 weeks postpartum and had been taking the drug for at least 2 weeks. A complete pumping of both breasts was analyzed. Samples were taken at a median of 16 hours after the previous dose. The median milk abacavir concentration was 0.063 mg/L (IQR 0.038 to 0.086 mg/L). The authors estimated a median daily infant dose of 0.038 mg, which corresponds to a median of 0.08% of the approved infant dosage and an RID of 0.11%.\nInfant Levels. Nine infants were breastfed either partially or exclusively by their mothers who had been taking abacavir 300 mg twice daily for 53 to 182 days as part of a 3-drug combination that included zidovudine and lamivudine. Infant blood was collected at a median of 1 month postpartum 11 to 17 hours after the mothers previous dose, and at a median of 1 hour (range 6 minutes to 35 hours) after the last breastfeeding. Eight of 9 infants studied had undetectable (<16 mcg/L) plasma abacavir levels.\nInfants were breastfed by mothers taking abacavir 600 mg once daily, although the extent of breastfeeding was not sated. Infant serum concentrations taken between 11 and 18 hours after maternal drug intake at 1 month of age ranged from 1 to 49 mcg/L.\nFive infants whose mothers were taking abacavir for HIV infections provided 10 plasma samples for analysis. The median times since the last milk intake was 1 hour (IQR 0.75 to 2.5 hours) and the median plasma concentration was 0.008 mg/L, with two samples below the lower limit of quantification."
   ],
   [
-   "Drug Levels and Effects > Effects in Breastfed Infants",
+   "Effects in Breastfed Infants",
    "An HIV-positive mother took a combination tablet containing dolutegravir 50 mg, abacavir sulfate 600 mg and lamivudine 300 mg (Triumeq) once daily. Her infant was exclusively breastfed for about 30 weeks and partially breastfed for about 20 weeks more. No obvious side effects were noted."
   ],
   [
-   "Drug Levels and Effects > Effects on Lactation and Breastmilk",
+   "Effects in Breastfed Infants > Effects on Lactation and Breastmilk",
    "Gynecomastia has been reported among men receiving highly active antiretroviral therapy. Gynecomastia is unilateral initially, but progresses to bilateral in about half of cases. No alterations in serum prolactin were noted and spontaneous resolution usually occurred within one year, even with continuation of the regimen. Some case reports and in vitro studies have suggested that protease inhibitors might cause hyperprolactinemia and galactorrhea in some male patients, although this has been disputed. The relevance of these findings to nursing mothers is not known. The prolactin level in a mother with established lactation may not affect her ability to breastfeed."
   ]
  ]
