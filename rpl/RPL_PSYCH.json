@@ -1,8 +1,8 @@
 {
  "metadata": {
   "zrodlo": "Rejestr Produktów Leczniczych, eksport CSV (rejestrymedyczne.ezdrowie.gov.pl)",
-  "stan_na_dzien": "2026-11-30",
-  "sha256_zrodla": "8568e7195e22bebe29da7ad082f5e63ee1351843fa3623ca3cbb95a8c919fa8c",
+  "stan_na_dzien": "2026-12-07",
+  "sha256_zrodla": "39219faa0f2469d51de2d5bf84e4c635d9530ac4b4f4baca5f20081131dd903f",
   "atc_prefiksy": [
    "N03",
    "N05",
@@ -19,10 +19,10 @@
   ],
   "refundacja_dataset_id": "84W|2026-10-01|17f2a99b885b",
   "uwaga": "RPL = pozwolenie na dopuszczenie do obrotu. NIE oznacza dostępności w aptece. Opakowanie bez GTIN = zwykle niewprowadzone na rynek PL. Brak dawkowania — dawkowanie wyłącznie z ChPL/kart DRUG_DB.",
-  "produkty": 2709,
-  "opakowania": 9873,
+  "produkty": 2705,
+  "opakowania": 9860,
   "bledy_parsowania_opakowan": 0,
-  "opakowania_bez_gtin": 1242,
+  "opakowania_bez_gtin": 1244,
   "opakowania_ze_statusem": {
    "Skasowane": 418
   },
@@ -8378,6 +8378,35 @@
      "status": null,
      "pozwolenie_eu": null,
      "id_opakowania": "165572",
+     "opis": "30 tabl.",
+     "refundacja_A1": null,
+     "refundacja_LP": null
+    }
+   ]
+  },
+  {
+   "id": "100549420",
+   "nazwa": "Solian",
+   "nazwa_powszechna": "Amisulpridum",
+   "substancja": "Amisulpridum 400 mg",
+   "moc": "400 mg",
+   "postac": "Tabletki powlekane",
+   "atc": [
+    "N05AL05"
+   ],
+   "podmiot": "Medezin Sp. z o.o.",
+   "pozwolenie": "439/26",
+   "waznosc_pozwolenia": "2031-11-20",
+   "chpl": "",
+   "ulotka": "",
+   "komunikaty_bezpieczenstwa": [],
+   "opakowania": [
+    {
+     "gtin": "05909991614133",
+     "kategoria": "Rp",
+     "status": null,
+     "pozwolenie_eu": null,
+     "id_opakowania": "169338",
      "opis": "30 tabl.",
      "refundacja_A1": null,
      "refundacja_LP": null
@@ -41162,65 +41191,6 @@
    ]
   },
   {
-   "id": "100413302",
-   "nazwa": "Dulsevia",
-   "nazwa_powszechna": "Duloxetinum",
-   "substancja": "Duloxetinum 30 mg",
-   "moc": "30 mg",
-   "postac": "Kapsułki dojelitowe, twarde",
-   "atc": [
-    "N06AX21"
-   ],
-   "podmiot": "InPharm Sp. z o.o.",
-   "pozwolenie": "328/18",
-   "waznosc_pozwolenia": "2023-11-30",
-   "chpl": "",
-   "ulotka": "",
-   "komunikaty_bezpieczenstwa": [],
-   "opakowania": [
-    {
-     "gtin": "05909991387624",
-     "kategoria": "Rp",
-     "status": null,
-     "pozwolenie_eu": null,
-     "id_opakowania": "130351",
-     "opis": "7 kaps.",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    },
-    {
-     "gtin": "05909991387631",
-     "kategoria": "Rp",
-     "status": null,
-     "pozwolenie_eu": null,
-     "id_opakowania": "130352",
-     "opis": "14 kaps.",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    },
-    {
-     "gtin": "05909991387648",
-     "kategoria": "Rp",
-     "status": null,
-     "pozwolenie_eu": null,
-     "id_opakowania": "130353",
-     "opis": "28 kaps.",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    },
-    {
-     "gtin": "05909991387655",
-     "kategoria": "Rp",
-     "status": null,
-     "pozwolenie_eu": null,
-     "id_opakowania": "130354",
-     "opis": "56 kaps.",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    }
-   ]
-  },
-  {
    "id": "100428060",
    "nazwa": "Dulsevia",
    "nazwa_powszechna": "Duloxetinum",
@@ -42806,6 +42776,16 @@
      "pozwolenie_eu": "EU/1/98/081/005",
      "id_opakowania": "148713",
      "opis": "30 tabl.",
+     "refundacja_A1": null,
+     "refundacja_LP": null
+    },
+    {
+     "gtin": null,
+     "kategoria": "Rp",
+     "status": null,
+     "pozwolenie_eu": "EU/1/98/081/008",
+     "id_opakowania": "169637",
+     "opis": "1 butel. 175 tabl.",
      "refundacja_A1": null,
      "refundacja_LP": null
     }
@@ -47250,55 +47230,6 @@
      "status": null,
      "pozwolenie_eu": null,
      "id_opakowania": "124244",
-     "opis": "56 tabl.",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    }
-   ]
-  },
-  {
-   "id": "100413420",
-   "nazwa": "Escitil",
-   "nazwa_powszechna": "Escitalopramum",
-   "substancja": "Escitalopramum 10 mg",
-   "moc": "10 mg",
-   "postac": "Tabletki powlekane",
-   "atc": [
-    "N06AB10"
-   ],
-   "podmiot": "PharmaVitae Sp. z o.o. sp. k.",
-   "pozwolenie": "340/18",
-   "waznosc_pozwolenia": "2023-12-06",
-   "chpl": "",
-   "ulotka": "",
-   "komunikaty_bezpieczenstwa": [],
-   "opakowania": [
-    {
-     "gtin": "05909991388058",
-     "kategoria": "Rp",
-     "status": null,
-     "pozwolenie_eu": null,
-     "id_opakowania": "130394",
-     "opis": "14 tabl.",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    },
-    {
-     "gtin": "05909991388065",
-     "kategoria": "Rp",
-     "status": null,
-     "pozwolenie_eu": null,
-     "id_opakowania": "130395",
-     "opis": "28 tabl.",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    },
-    {
-     "gtin": "05909991388072",
-     "kategoria": "Rp",
-     "status": null,
-     "pozwolenie_eu": null,
-     "id_opakowania": "130396",
      "opis": "56 tabl.",
      "refundacja_A1": null,
      "refundacja_LP": null
@@ -62331,55 +62262,6 @@
    ]
   },
   {
-   "id": "100354663",
-   "nazwa": "Levetiracetam Aurovitas",
-   "nazwa_powszechna": "Levetiracetamum",
-   "substancja": "Levetiracetamum 100 mg/ml",
-   "moc": "100 mg/ml",
-   "postac": "Roztwór doustny",
-   "atc": [
-    "N03AX14"
-   ],
-   "podmiot": "Aurovitas Pharma Polska Sp. z o.o.",
-   "pozwolenie": "24534",
-   "waznosc_pozwolenia": "2023-11-30",
-   "chpl": "https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/medicinal-products/35466/characteristic",
-   "ulotka": "https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/medicinal-products/35466/leaflet",
-   "komunikaty_bezpieczenstwa": [],
-   "opakowania": [
-    {
-     "gtin": "05909991361358",
-     "kategoria": "Rp",
-     "status": null,
-     "pozwolenie_eu": null,
-     "id_opakowania": "126629",
-     "opis": "1 butelka 150 ml 1 strzyk. 1 ml",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    },
-    {
-     "gtin": "05909991361365",
-     "kategoria": "Rp",
-     "status": null,
-     "pozwolenie_eu": null,
-     "id_opakowania": "126630",
-     "opis": "1 butelka 150 ml 1 strzyk. 3 ml",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    },
-    {
-     "gtin": "05909991361372",
-     "kategoria": "Rp",
-     "status": null,
-     "pozwolenie_eu": null,
-     "id_opakowania": "126631",
-     "opis": "1 butelka 300 ml 1 strzyk. 10 ml",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    }
-   ]
-  },
-  {
    "id": "100278590",
    "nazwa": "Levetiracetam Aurovitas",
    "nazwa_powszechna": "Levetiracetamum",
@@ -67566,7 +67448,7 @@
    "id": "100311524",
    "nazwa": "Corbilta",
    "nazwa_powszechna": "Levodopum + Carbidopum + Entacaponum",
-   "substancja": "Carbidopum 31.25 mg + Levodopum 125 mg + Entacaponum 200 mg",
+   "substancja": "Carbidopum 31.25 mg + Entacaponum 200 mg + Levodopum 125 mg",
    "moc": "125 mg + 31,25 mg + 200 mg",
    "postac": "Tabletki powlekane",
    "atc": [
@@ -72328,6 +72210,16 @@
      "pozwolenie_eu": "EU/1/07/392/004",
      "id_opakowania": "103699",
      "opis": "7 tabl.",
+     "refundacja_A1": null,
+     "refundacja_LP": null
+    },
+    {
+     "gtin": null,
+     "kategoria": "Rp",
+     "status": null,
+     "pozwolenie_eu": "EU/1/07/392/005",
+     "id_opakowania": "169632",
+     "opis": "30 tabl. w blistrze perforowanym",
      "refundacja_A1": null,
      "refundacja_LP": null
     }
@@ -85376,55 +85268,6 @@
    ]
   },
   {
-   "id": "100307238",
-   "nazwa": "Mirzaten",
-   "nazwa_powszechna": "Mirtazapinum",
-   "substancja": "",
-   "moc": "30 mg",
-   "postac": "Tabletki powlekane",
-   "atc": [
-    "N06AX11"
-   ],
-   "podmiot": "Forfarm Sp. z o.o.",
-   "pozwolenie": "533/13",
-   "waznosc_pozwolenia": "2023-12-06",
-   "chpl": "",
-   "ulotka": "",
-   "komunikaty_bezpieczenstwa": [],
-   "opakowania": [
-    {
-     "gtin": "05909997228440",
-     "kategoria": "Rp",
-     "status": null,
-     "pozwolenie_eu": null,
-     "id_opakowania": "87743",
-     "opis": "30 tabl.",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    },
-    {
-     "gtin": "05909997228457",
-     "kategoria": "Rp",
-     "status": null,
-     "pozwolenie_eu": null,
-     "id_opakowania": "87744",
-     "opis": "60 tabl.",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    },
-    {
-     "gtin": "05909997228464",
-     "kategoria": "Rp",
-     "status": null,
-     "pozwolenie_eu": null,
-     "id_opakowania": "87745",
-     "opis": "90 tabl.",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    }
-   ]
-  },
-  {
    "id": "100327471",
    "nazwa": "Mirzaten",
    "nazwa_powszechna": "Mirtazapinum",
@@ -86645,7 +86488,7 @@
    ],
    "podmiot": "Delfarma Sp. z o.o.",
    "pozwolenie": "422/21",
-   "waznosc_pozwolenia": "2026-12-02",
+   "waznosc_pozwolenia": "2031-12-02",
    "chpl": "",
    "ulotka": "",
    "komunikaty_bezpieczenstwa": [],
@@ -87427,7 +87270,7 @@
    "id": "100163549",
    "nazwa": "ValproLEK 300",
    "nazwa_powszechna": "Natrii valproas",
-   "substancja": "Natrii valproas + Acidum valproicum",
+   "substancja": "Acidum valproicum + Natrii valproas",
    "moc": "300 mg",
    "postac": "Tabletki o przedłużonym uwalnianiu",
    "atc": [
@@ -87471,7 +87314,7 @@
    "id": "100163555",
    "nazwa": "ValproLEK 500",
    "nazwa_powszechna": "Natrii valproas",
-   "substancja": "Acidum valproicum + Natrii valproas",
+   "substancja": "Natrii valproas + Acidum valproicum",
    "moc": "500 mg",
    "postac": "Tabletki o przedłużonym uwalnianiu",
    "atc": [
@@ -97359,7 +97202,7 @@
      "status": null,
      "pozwolenie_eu": "EU/1/08/479/002",
      "id_opakowania": "48860",
-     "opis": "1 fiol. proszku 1 fiol. rozp. 1 strzykawka 3 igły UR/Z/4c/051/26 - 04150073733131, 04262432571237 UR/Z/4c/099/26 - 04262432571299 UR/Z/4c/100/26 - 04262432571046 UR/Z/4c/097/26 - 04262432571237 UR/Z/4c/098/26 - 04262432571350 UR/Z/4c/116/26 - 04150073733131 UR/Z/4c/194/26 - 04262432571329 UR/Z/4c/277/26 - 04262432571268 UR/Z/4c/333/26",
+     "opis": "1 fiol. proszku 1 fiol. rozp. 1 strzykawka 3 igły UR/Z/4c/051/26 - 04150073733131, 04262432571237 UR/Z/4c/099/26 - 04262432571299 UR/Z/4c/100/26 - 04262432571046 UR/Z/4c/097/26 - 04262432571237 UR/Z/4c/098/26 - 04262432571350 UR/Z/4c/116/26 - 04150073733131 UR/Z/4c/194/26 - 04262432571329 UR/Z/4c/277/26 - 04262432571268 UR/Z/4c/333/26 - 04262432571329",
      "refundacja_A1": [
       "ryczałt"
      ],
@@ -105118,55 +104961,6 @@
      "pozwolenie_eu": null,
      "id_opakowania": "168175",
      "opis": "90 tabl.",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    }
-   ]
-  },
-  {
-   "id": "100306747",
-   "nazwa": "Nootropil",
-   "nazwa_powszechna": "Piracetamum",
-   "substancja": "",
-   "moc": "800 mg",
-   "postac": "Tabletki powlekane",
-   "atc": [
-    "N06BX03"
-   ],
-   "podmiot": "InPharm Sp. z o.o.",
-   "pozwolenie": "506/13",
-   "waznosc_pozwolenia": "2023-12-02",
-   "chpl": "",
-   "ulotka": "",
-   "komunikaty_bezpieczenstwa": [],
-   "opakowania": [
-    {
-     "gtin": "05909997228167",
-     "kategoria": "Rp",
-     "status": null,
-     "pozwolenie_eu": null,
-     "id_opakowania": "87614",
-     "opis": "30 tabl.",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    },
-    {
-     "gtin": "05909997228174",
-     "kategoria": "Rp",
-     "status": null,
-     "pozwolenie_eu": null,
-     "id_opakowania": "87615",
-     "opis": "90 tabl.",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    },
-    {
-     "gtin": "05909997228181",
-     "kategoria": "Rp",
-     "status": null,
-     "pozwolenie_eu": null,
-     "id_opakowania": "87616",
-     "opis": "150 tabl.",
      "refundacja_A1": null,
      "refundacja_LP": null
     }

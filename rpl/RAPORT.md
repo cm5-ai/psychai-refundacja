@@ -1,10 +1,10 @@
 # Spis RPL — leki psychiatryczne
 
-Stan RPL: 2026-11-30  
-Produkty: 2709, opakowania: 9873 (bez GTIN: 1242), błędy odczytu: 0, odczyt kontrolny: 0  
+Stan RPL: 2026-12-07  
+Produkty: 2705, opakowania: 9860 (bez GTIN: 1244), błędy odczytu: 0, odczyt kontrolny: 0  
 Statusy opakowań: {'Skasowane': 418}  
 Refundacja: 84W|2026-10-01|17f2a99b885b  
-sha256 spisu: `5abe5959b7e56b5185c8c93c494ecf58d5657b47046febd1c3d8f37291e823c0`
+sha256 spisu: `6c7e08ae65dfec8e53c5f4ab2b74452916df32e58e01dc55542f2151449c2ec5`
 
 ## GTIN z wykazu refundacji nieznalezione w tym wyciągu RPL (4)
 
