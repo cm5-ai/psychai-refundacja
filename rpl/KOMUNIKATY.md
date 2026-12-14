@@ -1,10 +1,10 @@
 # Komunikaty bezpieczeństwa — leki psychiatryczne (RPL)
 
-Stan RPL: 2026-12-07
+Stan RPL: 2026-12-14
 
 Brak nowych komunikatów od poprzedniego spisu.
 
-## Wszystkie produkty z komunikatami (139)
+## Wszystkie produkty z komunikatami (134)
 
 - Convulex (Acidum valproicum, 500 mg): https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/files/security-messages/medicinal-product/1569/file/1 - Komunikaty bezpieczeństwa
 - Convulex 150 (Acidum valproicum, 150 mg): https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/files/security-messages/medicinal-product/24812/file/1 - Komunikaty bezpieczeństwa
@@ -49,7 +49,6 @@ Brak nowych komunikatów od poprzedniego spisu.
 - Symcloza (Clozapinum, 200 mg): https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/files/security-messages/medicinal-product/38433/file/1 - DHPC Klozapina
 - Symcloza (Clozapinum, 25 mg): https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/files/security-messages/medicinal-product/38430/file/1 - DHPC Klozapina
 - Dexdor (Dexmedetomidinum, 100 mcg/ml): https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/files/security-messages/medicinal-product/25478/file/1 - Komunikaty bezpieczeństwa
-- Dexmedetomidine Accord (Dexmedetomidinum, 100 mcg/ml): https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/files/security-messages/medicinal-product/43335/file/1 - Komunikaty bezpieczeństwa
 - Dexmedetomidine Altan (Dexmedetomidinum, 4 mcg/ml): https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/files/security-messages/medicinal-product/40598/file/1 - Komunikaty bezpieczeństwa
 - Dexmedetomidine EVER Pharma (Dexmedetomidinum, ): https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/files/security-messages/medicinal-product/36865/file/1 - Komunikaty bezpieczeństwa
 - Dexmedetomidine Kalceks (Dexmedetomidinum, 100 mcg/ml): https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/files/security-messages/medicinal-product/40521/file/1 - Komunikaty bezpieczeństwa
@@ -121,10 +120,6 @@ Brak nowych komunikatów od poprzedniego spisu.
 - Serdolect (Sertindolum, 12 mg): https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/files/security-messages/medicinal-product/12845/file/1 - Komunikaty bezpieczeństwa
 - Serdolect (Sertindolum, 16 mg): https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/files/security-messages/medicinal-product/12844/file/1 - Komunikaty bezpieczeństwa
 - Serdolect (Sertindolum, 4 mg): https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/files/security-messages/medicinal-product/12846/file/1 - Komunikaty bezpieczeństwa
-- Epitoram (Topiramatum, 100 mg): https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/files/security-messages/medicinal-product/7147/file/1 - Komunikaty bezpieczeństwa
-- Epitoram (Topiramatum, 200 mg): https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/files/security-messages/medicinal-product/7514/file/1 - Komunikaty bezpieczeństwa
-- Epitoram (Topiramatum, 25 mg): https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/files/security-messages/medicinal-product/2237/file/1 - Komunikaty bezpieczeństwa
-- Epitoram (Topiramatum, 50 mg): https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/files/security-messages/medicinal-product/6232/file/1 - Komunikaty bezpieczeństwa
 - Etopro (Topiramatum, 100 mg): https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/files/security-messages/medicinal-product/17662/file/1 - Komunikaty bezpieczeństwa
 - Etopro (Topiramatum, 200 mg): https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/files/security-messages/medicinal-product/17664/file/1 - Komunikaty bezpieczeństwa
 - Etopro (Topiramatum, 25 mg): https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/files/security-messages/medicinal-product/17659/file/1 - Komunikaty bezpieczeństwa

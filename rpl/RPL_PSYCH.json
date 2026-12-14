@@ -1,8 +1,8 @@
 {
  "metadata": {
   "zrodlo": "Rejestr Produktów Leczniczych, eksport CSV (rejestrymedyczne.ezdrowie.gov.pl)",
-  "stan_na_dzien": "2026-12-07",
-  "sha256_zrodla": "39219faa0f2469d51de2d5bf84e4c635d9530ac4b4f4baca5f20081131dd903f",
+  "stan_na_dzien": "2026-12-14",
+  "sha256_zrodla": "5d35c698aa4a85a9c6fd7b2cebced563681025c4c5024a7e2b139626ca5092c4",
   "atc_prefiksy": [
    "N03",
    "N05",
@@ -19,15 +19,15 @@
   ],
   "refundacja_dataset_id": "84W|2026-10-01|17f2a99b885b",
   "uwaga": "RPL = pozwolenie na dopuszczenie do obrotu. NIE oznacza dostępności w aptece. Opakowanie bez GTIN = zwykle niewprowadzone na rynek PL. Brak dawkowania — dawkowanie wyłącznie z ChPL/kart DRUG_DB.",
-  "produkty": 2705,
-  "opakowania": 9860,
+  "produkty": 2697,
+  "opakowania": 9836,
   "bledy_parsowania_opakowan": 0,
-  "opakowania_bez_gtin": 1244,
+  "opakowania_bez_gtin": 1234,
   "opakowania_ze_statusem": {
    "Skasowane": 418
   },
   "odczyt_kontrolny": 0,
-  "komunikaty_produkty": 139,
+  "komunikaty_produkty": 134,
   "nowe_komunikaty": 0
  },
  "produkty": [
@@ -548,35 +548,6 @@
      "pozwolenie_eu": null,
      "id_opakowania": "133872",
      "opis": "90 tabl.",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    }
-   ]
-  },
-  {
-   "id": "100385014",
-   "nazwa": "Agomelatine Adamed",
-   "nazwa_powszechna": "Agomelatinum",
-   "substancja": "Agomelatinum 25 mg",
-   "moc": "25 mg",
-   "postac": "Tabletki powlekane",
-   "atc": [
-    "N06AX22"
-   ],
-   "podmiot": "Adamed Pharma S.A.",
-   "pozwolenie": "25016",
-   "waznosc_pozwolenia": "2023-12-11",
-   "chpl": "https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/medicinal-products/38501/characteristic",
-   "ulotka": "https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/medicinal-products/38501/leaflet",
-   "komunikaty_bezpieczenstwa": [],
-   "opakowania": [
-    {
-     "gtin": "05909991387266",
-     "kategoria": "Rp",
-     "status": null,
-     "pozwolenie_eu": null,
-     "id_opakowania": "130273",
-     "opis": "28 tabl.",
      "refundacja_A1": null,
      "refundacja_LP": null
     }
@@ -3992,55 +3963,6 @@
      "status": null,
      "pozwolenie_eu": null,
      "id_opakowania": "130360",
-     "opis": "100 tabl.",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    }
-   ]
-  },
-  {
-   "id": "100413348",
-   "nazwa": "Xanax",
-   "nazwa_powszechna": "Alprazolamum",
-   "substancja": "Alprazolamum 0.25 mg",
-   "moc": "0,25 mg",
-   "postac": "Tabletki",
-   "atc": [
-    "N05BA12"
-   ],
-   "podmiot": "Forfarm Sp. z o.o.",
-   "pozwolenie": "346/18",
-   "waznosc_pozwolenia": "2023-12-11",
-   "chpl": "",
-   "ulotka": "",
-   "komunikaty_bezpieczenstwa": [],
-   "opakowania": [
-    {
-     "gtin": "05909991387709",
-     "kategoria": "Rp",
-     "status": null,
-     "pozwolenie_eu": null,
-     "id_opakowania": "130361",
-     "opis": "30 tabl.",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    },
-    {
-     "gtin": "05909991387716",
-     "kategoria": "Rp",
-     "status": null,
-     "pozwolenie_eu": null,
-     "id_opakowania": "130362",
-     "opis": "50 tabl.",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    },
-    {
-     "gtin": "05909991387723",
-     "kategoria": "Rp",
-     "status": null,
-     "pozwolenie_eu": null,
-     "id_opakowania": "130363",
      "opis": "100 tabl.",
      "refundacja_A1": null,
      "refundacja_LP": null
@@ -27005,55 +26927,6 @@
    ]
   },
   {
-   "id": "100094624",
-   "nazwa": "Zyban",
-   "nazwa_powszechna": "Bupropioni hydrochloridum",
-   "substancja": "Bupropioni hydrochloridum 150 mg",
-   "moc": "150 mg",
-   "postac": "Tabletki powlekane o przedłużonym uwalnianiu",
-   "atc": [
-    "N06AX12"
-   ],
-   "podmiot": "GlaxoSmithKline (Ireland) Limited",
-   "pozwolenie": "04909",
-   "waznosc_pozwolenia": "2023-12-07",
-   "chpl": "https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/medicinal-products/9462/characteristic",
-   "ulotka": "https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/medicinal-products/9462/leaflet",
-   "komunikaty_bezpieczenstwa": [],
-   "opakowania": [
-    {
-     "gtin": "05909990490912",
-     "kategoria": "Rp",
-     "status": null,
-     "pozwolenie_eu": null,
-     "id_opakowania": "15680",
-     "opis": "30 tabl.",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    },
-    {
-     "gtin": "05909990490929",
-     "kategoria": "Rp",
-     "status": null,
-     "pozwolenie_eu": null,
-     "id_opakowania": "15681",
-     "opis": "60 tabl.",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    },
-    {
-     "gtin": "05909990490936",
-     "kategoria": "Rp",
-     "status": null,
-     "pozwolenie_eu": null,
-     "id_opakowania": "43839",
-     "opis": "100 tabl.",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    }
-   ]
-  },
-  {
    "id": "100099538",
    "nazwa": "Spamilan",
    "nazwa_powszechna": "Buspironi hydrochloridum",
@@ -27942,6 +27815,45 @@
      "pozwolenie_eu": null,
      "id_opakowania": "159696",
      "opis": "2 tabl.",
+     "refundacja_A1": null,
+     "refundacja_LP": null
+    }
+   ]
+  },
+  {
+   "id": "100549483",
+   "nazwa": "Dostinex",
+   "nazwa_powszechna": "Cabergolinum",
+   "substancja": "Cabergolinum/0.5 mg",
+   "moc": "0,5 mg",
+   "postac": "Tabletki",
+   "atc": [
+    "G02CB03"
+   ],
+   "podmiot": "Medezin Sp. z o.o.",
+   "pozwolenie": "443/26",
+   "waznosc_pozwolenia": "2031-11-24",
+   "chpl": "",
+   "ulotka": "",
+   "komunikaty_bezpieczenstwa": [],
+   "opakowania": [
+    {
+     "gtin": "05909991614201",
+     "kategoria": "Rp",
+     "status": null,
+     "pozwolenie_eu": null,
+     "id_opakowania": "169346",
+     "opis": "2 tabl.",
+     "refundacja_A1": null,
+     "refundacja_LP": null
+    },
+    {
+     "gtin": "05909991614218",
+     "kategoria": "Rp",
+     "status": null,
+     "pozwolenie_eu": null,
+     "id_opakowania": "169347",
+     "opis": "8 tabl.",
      "refundacja_A1": null,
      "refundacja_LP": null
     }
@@ -35268,130 +35180,6 @@
      "pozwolenie_eu": "EU/1/11/718/007",
      "id_opakowania": "85926",
      "opis": "5 fiol. 2 ml",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    }
-   ]
-  },
-  {
-   "id": "100433351",
-   "nazwa": "Dexmedetomidine Accord",
-   "nazwa_powszechna": "Dexmedetomidinum",
-   "substancja": "Dexmedetomidini hydrochloridum 100 mcg/ml",
-   "moc": "100 mcg/ml",
-   "postac": "Koncentrat do sporządzania roztworu do infuzji",
-   "atc": [
-    "N05CM18"
-   ],
-   "podmiot": "Accord Healthcare S.L.U.",
-   "pozwolenie": "",
-   "waznosc_pozwolenia": "",
-   "chpl": "",
-   "ulotka": "",
-   "komunikaty_bezpieczenstwa": [
-    "https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/files/security-messages/medicinal-product/43335/file/1",
-    "-",
-    "Komunikaty",
-    "bezpieczeństwa"
-   ],
-   "opakowania": [
-    {
-     "gtin": null,
-     "kategoria": "Rpz",
-     "status": null,
-     "pozwolenie_eu": "EU/1/19/1418/001",
-     "id_opakowania": "135773",
-     "opis": "1 fiol. 2 ml",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    },
-    {
-     "gtin": null,
-     "kategoria": "Rpz",
-     "status": null,
-     "pozwolenie_eu": "EU/1/19/1418/005",
-     "id_opakowania": "135774",
-     "opis": "1 fiol. 4 ml",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    },
-    {
-     "gtin": null,
-     "kategoria": "Rpz",
-     "status": null,
-     "pozwolenie_eu": "EU/1/19/1418/008",
-     "id_opakowania": "135775",
-     "opis": "1 fiol. 10 ml",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    },
-    {
-     "gtin": "05055565765814",
-     "kategoria": "Rpz",
-     "status": null,
-     "pozwolenie_eu": "EU/1/19/1418/006",
-     "id_opakowania": "135776",
-     "opis": "4 fiol. 4 ml",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    },
-    {
-     "gtin": null,
-     "kategoria": "Rpz",
-     "status": null,
-     "pozwolenie_eu": "EU/1/19/1418/002",
-     "id_opakowania": "135777",
-     "opis": "4 fiol. 2 ml",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    },
-    {
-     "gtin": null,
-     "kategoria": "Rpz",
-     "status": null,
-     "pozwolenie_eu": "EU/1/19/1418/009",
-     "id_opakowania": "135778",
-     "opis": "4 fiol. 10 ml",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    },
-    {
-     "gtin": null,
-     "kategoria": "Rpz",
-     "status": null,
-     "pozwolenie_eu": "EU/1/19/1418/003",
-     "id_opakowania": "135779",
-     "opis": "5 fiol. 2 ml",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    },
-    {
-     "gtin": null,
-     "kategoria": "Rpz",
-     "status": null,
-     "pozwolenie_eu": "EU/1/19/1418/010",
-     "id_opakowania": "135780",
-     "opis": "5 fiol. 10 ml",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    },
-    {
-     "gtin": null,
-     "kategoria": "Rpz",
-     "status": null,
-     "pozwolenie_eu": "EU/1/19/1418/007",
-     "id_opakowania": "135781",
-     "opis": "5 fiol. 4 ml",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    },
-    {
-     "gtin": null,
-     "kategoria": "Rpz",
-     "status": null,
-     "pozwolenie_eu": "EU/1/19/1418/004",
-     "id_opakowania": "135782",
-     "opis": "25 fiol. 2 ml",
      "refundacja_A1": null,
      "refundacja_LP": null
     }
@@ -46906,7 +46694,7 @@
    "atc": [
     "N06AB10"
    ],
-   "podmiot": "Medreg s.r.o.",
+   "podmiot": "Dr. Max Pharma s.r.o.",
    "pozwolenie": "28133",
    "waznosc_pozwolenia": "2028-11-24",
    "chpl": "https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/medicinal-products/47090/characteristic",
@@ -66428,7 +66216,7 @@
      "refundacja_LP": null
     },
     {
-     "gtin": null,
+     "gtin": "04069601018636",
      "kategoria": "Rp",
      "status": null,
      "pozwolenie_eu": "EU/1/19/1390/002",
@@ -67448,7 +67236,7 @@
    "id": "100311524",
    "nazwa": "Corbilta",
    "nazwa_powszechna": "Levodopum + Carbidopum + Entacaponum",
-   "substancja": "Carbidopum 31.25 mg + Entacaponum 200 mg + Levodopum 125 mg",
+   "substancja": "Levodopum 125 mg + Carbidopum 31.25 mg + Entacaponum 200 mg",
    "moc": "125 mg + 31,25 mg + 200 mg",
    "postac": "Tabletki powlekane",
    "atc": [
@@ -87270,7 +87058,7 @@
    "id": "100163549",
    "nazwa": "ValproLEK 300",
    "nazwa_powszechna": "Natrii valproas",
-   "substancja": "Acidum valproicum + Natrii valproas",
+   "substancja": "Natrii valproas + Acidum valproicum",
    "moc": "300 mg",
    "postac": "Tabletki o przedłużonym uwalnianiu",
    "atc": [
@@ -87314,7 +87102,7 @@
    "id": "100163555",
    "nazwa": "ValproLEK 500",
    "nazwa_powszechna": "Natrii valproas",
-   "substancja": "Natrii valproas + Acidum valproicum",
+   "substancja": "Acidum valproicum + Natrii valproas",
    "moc": "500 mg",
    "postac": "Tabletki o przedłużonym uwalnianiu",
    "atc": [
@@ -138358,35 +138146,6 @@
    ]
   },
   {
-   "id": "100458903",
-   "nazwa": "Diacomit",
-   "nazwa_powszechna": "Stiripentolum",
-   "substancja": "stiripentolum 100 mg",
-   "moc": "100 mg",
-   "postac": "Kapsułki twarde",
-   "atc": [
-    "N03AX17"
-   ],
-   "podmiot": "Biocodex",
-   "pozwolenie": "",
-   "waznosc_pozwolenia": "",
-   "chpl": "",
-   "ulotka": "",
-   "komunikaty_bezpieczenstwa": [],
-   "opakowania": [
-    {
-     "gtin": "05909991477301",
-     "kategoria": "Rpz",
-     "status": null,
-     "pozwolenie_eu": "EU/1/06/367/013",
-     "id_opakowania": "142135",
-     "opis": "100 kaps.",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    }
-   ]
-  },
-  {
    "id": "100172979",
    "nazwa": "Diacomit",
    "nazwa_powszechna": "Stiripentolum",
@@ -140493,182 +140252,6 @@
      "pozwolenie_eu": "EU/1/97/044/006",
      "id_opakowania": "23756",
      "opis": "100 tabl. w butelce",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    }
-   ]
-  },
-  {
-   "id": "100071474",
-   "nazwa": "Epitoram",
-   "nazwa_powszechna": "Topiramatum",
-   "substancja": "Topiramatum 100 mg",
-   "moc": "100 mg",
-   "postac": "Tabletki powlekane",
-   "atc": [
-    "N03AX11"
-   ],
-   "podmiot": "Aurovitas Pharma Polska Sp. z o.o.",
-   "pozwolenie": "14665",
-   "waznosc_pozwolenia": "2023-12-07",
-   "chpl": "https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/medicinal-products/7147/characteristic",
-   "ulotka": "https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/medicinal-products/7147/leaflet",
-   "komunikaty_bezpieczenstwa": [
-    "https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/files/security-messages/medicinal-product/7147/file/1",
-    "-",
-    "Komunikaty",
-    "bezpieczeństwa"
-   ],
-   "opakowania": [
-    {
-     "gtin": "05909990649594",
-     "kategoria": "Rp",
-     "status": null,
-     "pozwolenie_eu": null,
-     "id_opakowania": "43959",
-     "opis": "28 tabl.",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    },
-    {
-     "gtin": "05909990649600",
-     "kategoria": "Rp",
-     "status": null,
-     "pozwolenie_eu": null,
-     "id_opakowania": "43960",
-     "opis": "60 tabl.",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    }
-   ]
-  },
-  {
-   "id": "100075147",
-   "nazwa": "Epitoram",
-   "nazwa_powszechna": "Topiramatum",
-   "substancja": "Topiramatum 200 mg",
-   "moc": "200 mg",
-   "postac": "Tabletki powlekane",
-   "atc": [
-    "N03AX11"
-   ],
-   "podmiot": "Aurovitas Pharma Polska Sp. z o.o.",
-   "pozwolenie": "14664",
-   "waznosc_pozwolenia": "2023-12-07",
-   "chpl": "https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/medicinal-products/7514/characteristic",
-   "ulotka": "https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/medicinal-products/7514/leaflet",
-   "komunikaty_bezpieczenstwa": [
-    "https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/files/security-messages/medicinal-product/7514/file/1",
-    "-",
-    "Komunikaty",
-    "bezpieczeństwa"
-   ],
-   "opakowania": [
-    {
-     "gtin": "05909990649617",
-     "kategoria": "Rp",
-     "status": null,
-     "pozwolenie_eu": null,
-     "id_opakowania": "43961",
-     "opis": "28 tabl.",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    },
-    {
-     "gtin": "05909990649624",
-     "kategoria": "Rp",
-     "status": null,
-     "pozwolenie_eu": null,
-     "id_opakowania": "43962",
-     "opis": "60 tabl.",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    }
-   ]
-  },
-  {
-   "id": "100022375",
-   "nazwa": "Epitoram",
-   "nazwa_powszechna": "Topiramatum",
-   "substancja": "Topiramatum 25 mg",
-   "moc": "25 mg",
-   "postac": "Tabletki powlekane",
-   "atc": [
-    "N03AX11"
-   ],
-   "podmiot": "Aurovitas Pharma Polska Sp. z o.o.",
-   "pozwolenie": "14667",
-   "waznosc_pozwolenia": "2023-12-07",
-   "chpl": "https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/medicinal-products/2237/characteristic",
-   "ulotka": "https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/medicinal-products/2237/leaflet",
-   "komunikaty_bezpieczenstwa": [
-    "https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/files/security-messages/medicinal-product/2237/file/1",
-    "-",
-    "Komunikaty",
-    "bezpieczeństwa"
-   ],
-   "opakowania": [
-    {
-     "gtin": "05909990649556",
-     "kategoria": "Rp",
-     "status": null,
-     "pozwolenie_eu": null,
-     "id_opakowania": "43952",
-     "opis": "28 tabl.",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    },
-    {
-     "gtin": "05909990649563",
-     "kategoria": "Rp",
-     "status": null,
-     "pozwolenie_eu": null,
-     "id_opakowania": "43953",
-     "opis": "60 tabl.",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    }
-   ]
-  },
-  {
-   "id": "100062328",
-   "nazwa": "Epitoram",
-   "nazwa_powszechna": "Topiramatum",
-   "substancja": "Topiramatum 50 mg",
-   "moc": "50 mg",
-   "postac": "Tabletki powlekane",
-   "atc": [
-    "N03AX11"
-   ],
-   "podmiot": "Aurovitas Pharma Polska Sp. z o.o.",
-   "pozwolenie": "14666",
-   "waznosc_pozwolenia": "2023-12-07",
-   "chpl": "https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/medicinal-products/6232/characteristic",
-   "ulotka": "https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/medicinal-products/6232/leaflet",
-   "komunikaty_bezpieczenstwa": [
-    "https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/files/security-messages/medicinal-product/6232/file/1",
-    "-",
-    "Komunikaty",
-    "bezpieczeństwa"
-   ],
-   "opakowania": [
-    {
-     "gtin": "05909990649570",
-     "kategoria": "Rp",
-     "status": null,
-     "pozwolenie_eu": null,
-     "id_opakowania": "43956",
-     "opis": "28 tabl.",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    },
-    {
-     "gtin": "05909990649587",
-     "kategoria": "Rp",
-     "status": null,
-     "pozwolenie_eu": null,
-     "id_opakowania": "43957",
-     "opis": "60 tabl.",
      "refundacja_A1": null,
      "refundacja_LP": null
     }

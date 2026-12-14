@@ -1,10 +1,10 @@
 # Spis RPL — leki psychiatryczne
 
-Stan RPL: 2026-12-07  
-Produkty: 2705, opakowania: 9860 (bez GTIN: 1244), błędy odczytu: 0, odczyt kontrolny: 0  
+Stan RPL: 2026-12-14  
+Produkty: 2697, opakowania: 9836 (bez GTIN: 1234), błędy odczytu: 0, odczyt kontrolny: 0  
 Statusy opakowań: {'Skasowane': 418}  
 Refundacja: 84W|2026-10-01|17f2a99b885b  
-sha256 spisu: `6c7e08ae65dfec8e53c5f4ab2b74452916df32e58e01dc55542f2151449c2ec5`
+sha256 spisu: `869fb00773fd14adc29b3d5ab5d27a0c808a34cfd1fa484586230f96222d82b2`
 
 ## GTIN z wykazu refundacji nieznalezione w tym wyciągu RPL (4)
 
@@ -38,7 +38,7 @@ sha256 spisu: `6c7e08ae65dfec8e53c5f4ab2b74452916df32e58e01dc55542f2151449c2ec5`
 - **Buprenorphini hydrochloridum + Naloxoni hydrochloridum**: Tabletki podjęzykowe: 0,7 mg + 0,18 mg, 1,4 mg + 0,36 mg, 11,4 mg + 2,9 mg, 2,9 mg + 0,71 mg, 5,7 mg + 1,4 mg, 8,6 mg + 2,1 mg
 - **Buprenorphini hydrochloridum + Naloxoni hydrochloridum dihydricum**: Lamelki podjęzykowe: 12 mg + 3 mg, 2 mg + 0,5 mg, 4 mg + 1 mg, 8 mg + 2 mg; Tabletki podjęzykowe: 16 mg + 4 mg, 2 mg + 0,5 mg, 8 mg + 2 mg
 - **Buprenorphinum**: Roztwór do wstrzykiwań: 0,3 mg/ml; Roztwór do wstrzykiwań o przedłużonym uwalnianiu: 128 mg, 16 mg, 160 mg, 24 mg, 32 mg, 64 mg, 8 mg, 96 mg; System transdermalny: 35 mcg/h, 52,5 mcg/h, 70 mcg/h; System transdermalny, plaster: 35 mcg/h, 35 mcg/h (20 mg), 40 mg, 52,5 mcg/h, 52,5 mcg/h (30 mg); Tabletki podjęzykowe: 0,2 mg, 0,4 mg
-- **Bupropioni hydrochloridum**: Tabletki o zmodyfikowanym uwalnianiu: 150 mg, 300 mg; Tabletki powlekane o przedłużonym uwalnianiu: 150 mg
+- **Bupropioni hydrochloridum**: Tabletki o zmodyfikowanym uwalnianiu: 150 mg, 300 mg
 - **Buspironi hydrochloridum**: Tabletki: 10 mg, 5 mg
 - **Cabergolinum**: Tabletki: 0,5 mg, 0.5 mg
 - **Cannabidiolum**: Roztwór doustny: 100 mg/ml
@@ -179,7 +179,7 @@ sha256 spisu: `6c7e08ae65dfec8e53c5f4ab2b74452916df32e58e01dc55542f2151449c2ec5`
 - **Sertindolum**: Tabletki powlekane: 12 mg, 16 mg, 4 mg
 - **Sertralinum**: Tabletki powlekane: 100 mg, 150 mg, 25 mg, 50 mg
 - **Solriamfetolum**: Tabletki powlekane: 150 mg, 75 mg
-- **Stiripentolum**: Kapsułki twarde: 100 mg, 250 mg, 500 mg; Proszek do sporządzania zawiesiny doustnej: 250 mg, 500 mg
+- **Stiripentolum**: Kapsułki twarde: 250 mg, 500 mg; Proszek do sporządzania zawiesiny doustnej: 250 mg, 500 mg
 - **Sulpiridum**: Kapsułki twarde: 100 mg, 50 mg; Tabletki: 100 mg, 200 mg, 50 mg
 - **Sultiamum**: Zawiesina doustna: 20 mg/ml
 - **Tasimelteonum**: Kapsułki twarde: 20 mg
