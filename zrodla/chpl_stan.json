@@ -1196,25 +1196,6 @@
 "sha": "7c3a8dde092c1e7a",
 "sub": "RISPERIDON"
 },
-"100094624": {
-"chpl": "https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/medicinal-products/9462/characteristic",
-"moc": "150 mg",
-"nazwa": "Zyban",
-"podmiot": "GlaxoSmithKline (Ireland) Limited",
-"sekcje": {
-"4.1": "d45ae76fcb665af4",
-"4.2": "ef562401da278fc6",
-"4.3": "b86b5ec7af736293",
-"4.4": "8114fc7097086906",
-"4.5": "609075bc71630fb8",
-"4.6": "a3818272571d4cb6",
-"4.7": "a341cca3cdad689f",
-"4.8": "440dbce8465daa7b",
-"4.9": "c25a69af6d015493"
-},
-"sha": "bc5ad5a3e8ac153e",
-"sub": "BUPROPION"
-},
 "100094890": {
 "chpl": "https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/medicinal-products/9489/characteristic",
 "moc": "75 mg",
@@ -9171,9 +9152,9 @@
 "4.6": "5f04314c3de5458b",
 "4.7": "bcbf10c5be5ee6e9",
 "4.8": "7411e127557057e6",
-"4.9": "222cfea4765c7616"
+"4.9": "aed13db575bbec02"
 },
-"sha": "d6d176fc6d11350d",
+"sha": "a3d394a10c919e60",
 "sub": "ARYPIPRAZOL"
 },
 "100343145": {
@@ -9190,9 +9171,9 @@
 "4.6": "5f04314c3de5458b",
 "4.7": "bcbf10c5be5ee6e9",
 "4.8": "7411e127557057e6",
-"4.9": "fc8d8561685fa234"
+"4.9": "8d58bbee0723579a"
 },
-"sha": "bbb196020a5757c9",
+"sha": "574c38db3f93684d",
 "sub": "ARYPIPRAZOL"
 },
 "100343151": {
@@ -9209,9 +9190,9 @@
 "4.6": "5f04314c3de5458b",
 "4.7": "bcbf10c5be5ee6e9",
 "4.8": "7411e127557057e6",
-"4.9": "e9b509282a8bf897"
+"4.9": "956085d3a6ac4b57"
 },
-"sha": "56eb07be55ad38f2",
+"sha": "f58c7e04cf7ac079",
 "sub": "ARYPIPRAZOL"
 },
 "100343530": {
@@ -10580,25 +10561,6 @@
 "4.9": "9f0a24aa6153cc91"
 },
 "sha": "6d9c0a9bd6578707",
-"sub": "AGOMELATYNA"
-},
-"100385014": {
-"chpl": "https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/medicinal-products/38501/characteristic",
-"moc": "25 mg",
-"nazwa": "Agomelatine Adamed",
-"podmiot": "Adamed Pharma S.A.",
-"sekcje": {
-"4.1": "a6c94878f9cc6d59",
-"4.2": "1ccf73022e4ebe31",
-"4.3": "a7105c7783941856",
-"4.4": "f6409c46c62c517b",
-"4.5": "be592c9383f65894",
-"4.6": "f6f15f36d7e134ca",
-"4.7": "49cb6548d989807c",
-"4.8": "d39707681c981731",
-"4.9": "1c62ff21e5e62463"
-},
-"sha": "e13a8434ea648320",
 "sub": "AGOMELATYNA"
 },
 "100385480": {
@@ -14139,7 +14101,7 @@
 "chpl": "https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/medicinal-products/47090/characteristic",
 "moc": "10 mg",
 "nazwa": "Escitalopram Medreg",
-"podmiot": "Medreg s.r.o.",
+"podmiot": "Dr. Max Pharma s.r.o.",
 "sekcje": {
 "4.1": "1edb88fcb46ee5f9",
 "4.2": "09ab51f3fad72b80",
