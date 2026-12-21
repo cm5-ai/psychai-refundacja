@@ -1,8 +1,8 @@
 {
  "metadata": {
   "zrodlo": "Rejestr Produktów Leczniczych, eksport CSV (rejestrymedyczne.ezdrowie.gov.pl)",
-  "stan_na_dzien": "2026-12-14",
-  "sha256_zrodla": "5d35c698aa4a85a9c6fd7b2cebced563681025c4c5024a7e2b139626ca5092c4",
+  "stan_na_dzien": "2026-12-21",
+  "sha256_zrodla": "a361ae8909ed1636907ee80c039214f460440af038a12e92befbb6c4cc5c95c7",
   "atc_prefiksy": [
    "N03",
    "N05",
@@ -19,7 +19,7 @@
   ],
   "refundacja_dataset_id": "84W|2026-10-01|17f2a99b885b",
   "uwaga": "RPL = pozwolenie na dopuszczenie do obrotu. NIE oznacza dostępności w aptece. Opakowanie bez GTIN = zwykle niewprowadzone na rynek PL. Brak dawkowania — dawkowanie wyłącznie z ChPL/kart DRUG_DB.",
-  "produkty": 2697,
+  "produkty": 2694,
   "opakowania": 9836,
   "bledy_parsowania_opakowan": 0,
   "opakowania_bez_gtin": 1234,
@@ -897,45 +897,6 @@
      "status": null,
      "pozwolenie_eu": null,
      "id_opakowania": "60230",
-     "opis": "100 tabl.",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    }
-   ]
-  },
-  {
-   "id": "100307729",
-   "nazwa": "Afobam",
-   "nazwa_powszechna": "Alprazolamum",
-   "substancja": "Alprazolamum 0.25 mg",
-   "moc": "0,25 mg",
-   "postac": "Tabletki",
-   "atc": [
-    "N05BA12"
-   ],
-   "podmiot": "Forfarm Sp. z o.o.",
-   "pozwolenie": "554/13",
-   "waznosc_pozwolenia": "2023-12-20",
-   "chpl": "",
-   "ulotka": "",
-   "komunikaty_bezpieczenstwa": [],
-   "opakowania": [
-    {
-     "gtin": "05909997226064",
-     "kategoria": "Rp",
-     "status": null,
-     "pozwolenie_eu": null,
-     "id_opakowania": "87919",
-     "opis": "30 tabl.",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    },
-    {
-     "gtin": "05909997226071",
-     "kategoria": "Rp",
-     "status": null,
-     "pozwolenie_eu": null,
-     "id_opakowania": "87921",
      "opis": "100 tabl.",
      "refundacja_A1": null,
      "refundacja_LP": null
@@ -2612,6 +2573,45 @@
      "pozwolenie_eu": null,
      "id_opakowania": "153159",
      "opis": "30 tabl.",
+     "refundacja_A1": null,
+     "refundacja_LP": null
+    }
+   ]
+  },
+  {
+   "id": "100519370",
+   "nazwa": "Alpragen",
+   "nazwa_powszechna": "Alprazolamum",
+   "substancja": "Alprazolamum 0.5 mg",
+   "moc": "0,5 mg",
+   "postac": "Tabletki",
+   "atc": [
+    "N05BA12"
+   ],
+   "podmiot": "InPharm Sp. z o.o.",
+   "pozwolenie": "453/26",
+   "waznosc_pozwolenia": "2031-11-30",
+   "chpl": "",
+   "ulotka": "",
+   "komunikaty_bezpieczenstwa": [],
+   "opakowania": [
+    {
+     "gtin": "05909991615093",
+     "kategoria": "Rp",
+     "status": null,
+     "pozwolenie_eu": null,
+     "id_opakowania": "169487",
+     "opis": "30 tabl.",
+     "refundacja_A1": null,
+     "refundacja_LP": null
+    },
+    {
+     "gtin": "05909991615109",
+     "kategoria": "Rp",
+     "status": null,
+     "pozwolenie_eu": null,
+     "id_opakowania": "169488",
+     "opis": "60 tabl.",
      "refundacja_A1": null,
      "refundacja_LP": null
     }
@@ -15417,6 +15417,36 @@
      "opis": "56 tabl. w pojemniku",
      "refundacja_A1": null,
      "refundacja_LP": null
+    },
+    {
+     "gtin": "05901812163714",
+     "kategoria": "Rp",
+     "status": null,
+     "pozwolenie_eu": null,
+     "id_opakowania": "169770",
+     "opis": "35 tabl.",
+     "refundacja_A1": null,
+     "refundacja_LP": null
+    },
+    {
+     "gtin": "05901812163721",
+     "kategoria": "Rp",
+     "status": null,
+     "pozwolenie_eu": null,
+     "id_opakowania": "169771",
+     "opis": "42 tabl.",
+     "refundacja_A1": null,
+     "refundacja_LP": null
+    },
+    {
+     "gtin": "05901812163738",
+     "kategoria": "Rp",
+     "status": null,
+     "pozwolenie_eu": null,
+     "id_opakowania": "169772",
+     "opis": "49 tabl.",
+     "refundacja_A1": null,
+     "refundacja_LP": null
     }
    ]
   },
@@ -15490,6 +15520,36 @@
      "opis": "56 tabl. w pojemniku",
      "refundacja_A1": null,
      "refundacja_LP": null
+    },
+    {
+     "gtin": "05901812163745",
+     "kategoria": "Rp",
+     "status": null,
+     "pozwolenie_eu": null,
+     "id_opakowania": "169767",
+     "opis": "35 tabl.",
+     "refundacja_A1": null,
+     "refundacja_LP": null
+    },
+    {
+     "gtin": "05901812163752",
+     "kategoria": "Rp",
+     "status": null,
+     "pozwolenie_eu": null,
+     "id_opakowania": "169768",
+     "opis": "42 tabl.",
+     "refundacja_A1": null,
+     "refundacja_LP": null
+    },
+    {
+     "gtin": "05901812163769",
+     "kategoria": "Rp",
+     "status": null,
+     "pozwolenie_eu": null,
+     "id_opakowania": "169769",
+     "opis": "49 tabl.",
+     "refundacja_A1": null,
+     "refundacja_LP": null
     }
    ]
   },
@@ -15557,6 +15617,36 @@
      "pozwolenie_eu": null,
      "id_opakowania": "135115",
      "opis": "56 tabl. w pojemniku",
+     "refundacja_A1": null,
+     "refundacja_LP": null
+    },
+    {
+     "gtin": "05901812163776",
+     "kategoria": "Rp",
+     "status": null,
+     "pozwolenie_eu": null,
+     "id_opakowania": "169764",
+     "opis": "35 tabl.",
+     "refundacja_A1": null,
+     "refundacja_LP": null
+    },
+    {
+     "gtin": "05901812163783",
+     "kategoria": "Rp",
+     "status": null,
+     "pozwolenie_eu": null,
+     "id_opakowania": "169765",
+     "opis": "42 tabl.",
+     "refundacja_A1": null,
+     "refundacja_LP": null
+    },
+    {
+     "gtin": "05901812163790",
+     "kategoria": "Rp",
+     "status": null,
+     "pozwolenie_eu": null,
+     "id_opakowania": "169766",
+     "opis": "49 tabl.",
      "refundacja_A1": null,
      "refundacja_LP": null
     }
@@ -30628,7 +30718,7 @@
    "atc": [
     "N06AB04"
    ],
-   "podmiot": "Medreg s.r.o.",
+   "podmiot": "Dr. Max Pharma s.r.o.",
    "pozwolenie": "28725",
    "waznosc_pozwolenia": "2029-11-28",
    "chpl": "https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/medicinal-products/48448/characteristic",
@@ -36186,35 +36276,6 @@
      "status": null,
      "pozwolenie_eu": null,
      "id_opakowania": "114855",
-     "opis": "20 tabl.",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    }
-   ]
-  },
-  {
-   "id": "100413667",
-   "nazwa": "Relanium",
-   "nazwa_powszechna": "Diazepamum",
-   "substancja": "",
-   "moc": "5 mg",
-   "postac": "Tabletki",
-   "atc": [
-    "N05BA01"
-   ],
-   "podmiot": "Pharmapoint SA",
-   "pozwolenie": "360/18",
-   "waznosc_pozwolenia": "2023-12-18",
-   "chpl": "",
-   "ulotka": "",
-   "komunikaty_bezpieczenstwa": [],
-   "opakowania": [
-    {
-     "gtin": "05909991389390",
-     "kategoria": "Rp",
-     "status": null,
-     "pozwolenie_eu": null,
-     "id_opakowania": "130554",
      "opis": "20 tabl.",
      "refundacja_A1": null,
      "refundacja_LP": null
@@ -42642,65 +42703,6 @@
      "status": null,
      "pozwolenie_eu": "EU/1/98/082/005",
      "id_opakowania": "119658",
-     "opis": "175 tabl.",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    }
-   ]
-  },
-  {
-   "id": "100261884",
-   "nazwa": "Entacapone Orion",
-   "nazwa_powszechna": "Entacaponum",
-   "substancja": "Entacaponum 200 mg",
-   "moc": "200 mg",
-   "postac": "Tabletki powlekane",
-   "atc": [
-    "N04BX02"
-   ],
-   "podmiot": "Orion Corporation",
-   "pozwolenie": "",
-   "waznosc_pozwolenia": "",
-   "chpl": "",
-   "ulotka": "",
-   "komunikaty_bezpieczenstwa": [],
-   "opakowania": [
-    {
-     "gtin": "05909990917846",
-     "kategoria": "Rp",
-     "status": null,
-     "pozwolenie_eu": "EU/1/11/708/001",
-     "id_opakowania": "71164",
-     "opis": "30 tabl.",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    },
-    {
-     "gtin": "05909990917853",
-     "kategoria": "Rp",
-     "status": null,
-     "pozwolenie_eu": "EU/1/11/708/002",
-     "id_opakowania": "71165",
-     "opis": "60 tabl.",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    },
-    {
-     "gtin": "05909990917860",
-     "kategoria": "Rp",
-     "status": null,
-     "pozwolenie_eu": "EU/1/11/708/003",
-     "id_opakowania": "71166",
-     "opis": "100 tabl.",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    },
-    {
-     "gtin": "05909990917877",
-     "kategoria": "Rp",
-     "status": null,
-     "pozwolenie_eu": "EU/1/11/708/004",
-     "id_opakowania": "71167",
      "opis": "175 tabl.",
      "refundacja_A1": null,
      "refundacja_LP": null
@@ -67236,7 +67238,7 @@
    "id": "100311524",
    "nazwa": "Corbilta",
    "nazwa_powszechna": "Levodopum + Carbidopum + Entacaponum",
-   "substancja": "Levodopum 125 mg + Carbidopum 31.25 mg + Entacaponum 200 mg",
+   "substancja": "Carbidopum 31.25 mg + Levodopum 125 mg + Entacaponum 200 mg",
    "moc": "125 mg + 31,25 mg + 200 mg",
    "postac": "Tabletki powlekane",
    "atc": [
@@ -87058,7 +87060,7 @@
    "id": "100163549",
    "nazwa": "ValproLEK 300",
    "nazwa_powszechna": "Natrii valproas",
-   "substancja": "Natrii valproas + Acidum valproicum",
+   "substancja": "Acidum valproicum + Natrii valproas",
    "moc": "300 mg",
    "postac": "Tabletki o przedłużonym uwalnianiu",
    "atc": [
@@ -87102,7 +87104,7 @@
    "id": "100163555",
    "nazwa": "ValproLEK 500",
    "nazwa_powszechna": "Natrii valproas",
-   "substancja": "Acidum valproicum + Natrii valproas",
+   "substancja": "Natrii valproas + Acidum valproicum",
    "moc": "500 mg",
    "postac": "Tabletki o przedłużonym uwalnianiu",
    "atc": [
@@ -111899,7 +111901,7 @@
    "atc": [
     "N02BF02"
    ],
-   "podmiot": "Medreg s.r.o.",
+   "podmiot": "Dr. Max Pharma s.r.o.",
    "pozwolenie": "28691",
    "waznosc_pozwolenia": "2029-11-08",
    "chpl": "https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/medicinal-products/46981/characteristic",
@@ -112028,7 +112030,7 @@
    "atc": [
     "N02BF02"
    ],
-   "podmiot": "Medreg s.r.o.",
+   "podmiot": "Dr. Max Pharma s.r.o.",
    "pozwolenie": "28690",
    "waznosc_pozwolenia": "2029-11-08",
    "chpl": "https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/medicinal-products/46980/characteristic",
@@ -137349,7 +137351,7 @@
    "atc": [
     "N06AB06"
    ],
-   "podmiot": "Medreg s.r.o.",
+   "podmiot": "Dr. Max Pharma s.r.o.",
    "pozwolenie": "28293",
    "waznosc_pozwolenia": "2029-03-06",
    "chpl": "https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/medicinal-products/47177/characteristic",
@@ -137452,7 +137454,7 @@
    "atc": [
     "N06AB06"
    ],
-   "podmiot": "Medreg s.r.o.",
+   "podmiot": "Dr. Max Pharma s.r.o.",
    "pozwolenie": "28292",
    "waznosc_pozwolenia": "2029-03-06",
    "chpl": "https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/medicinal-products/47176/characteristic",
@@ -150578,65 +150580,6 @@
      "pozwolenie_eu": null,
      "id_opakowania": "48397",
      "opis": "90 kaps.",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    }
-   ]
-  },
-  {
-   "id": "100413650",
-   "nazwa": "Apo-Zolpin",
-   "nazwa_powszechna": "Zolpidemi tartras",
-   "substancja": "Zolpidemi tartras 10 mg",
-   "moc": "10 mg",
-   "postac": "Tabletki powlekane",
-   "atc": [
-    "N05CF02"
-   ],
-   "podmiot": "InPharm Sp. z o.o.",
-   "pozwolenie": "359/18",
-   "waznosc_pozwolenia": "2023-12-18",
-   "chpl": "",
-   "ulotka": "",
-   "komunikaty_bezpieczenstwa": [],
-   "opakowania": [
-    {
-     "gtin": "05909991389352",
-     "kategoria": "Rp",
-     "status": null,
-     "pozwolenie_eu": null,
-     "id_opakowania": "130550",
-     "opis": "10 tabl.",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    },
-    {
-     "gtin": "05909991389369",
-     "kategoria": "Rp",
-     "status": null,
-     "pozwolenie_eu": null,
-     "id_opakowania": "130551",
-     "opis": "20 tabl.",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    },
-    {
-     "gtin": "05909991389376",
-     "kategoria": "Rp",
-     "status": null,
-     "pozwolenie_eu": null,
-     "id_opakowania": "130552",
-     "opis": "30 tabl.",
-     "refundacja_A1": null,
-     "refundacja_LP": null
-    },
-    {
-     "gtin": "05909991389383",
-     "kategoria": "Rp",
-     "status": null,
-     "pozwolenie_eu": null,
-     "id_opakowania": "130553",
-     "opis": "50 tabl.",
      "refundacja_A1": null,
      "refundacja_LP": null
     }
