@@ -1,8 +1,8 @@
 # Braki MZ — leki psychiatryczne
 
-Dz.Urz.MZ 2026 poz. 76 z dnia 2026-10-29, stan na 2026-11-06 — 337 GTIN ogółem, psychiatrycznych: 106
+Dz.Urz.MZ 2026 poz. 90 z dnia 2026-12-17, stan na 2026-12-25 — 342 GTIN ogółem, psychiatrycznych: 106
 
-https://dziennikmz.mz.gov.pl/DUM_MZ/2026/76/akt.pdf
+https://dziennikmz.mz.gov.pl/DUM_MZ/2026/90/akt.pdf
 
 - Absenor 300 mg (Natrii valproas) — GTIN 05909990042371
 - Absenor 500 mg (Natrii valproas) — GTIN 05909990042364
@@ -24,7 +24,6 @@ https://dziennikmz.mz.gov.pl/DUM_MZ/2026/76/akt.pdf
 - Clopixol 10 mg (Zuclopenthixolum) — GTIN 05909990126729
 - Concerta 18 mg (Methylphenidati hydrochloridum) — GTIN 05909990655021
 - Concerta 36 mg (Methylphenidati hydrochloridum) — GTIN 05909990655038
-- Decaldol 50 mg/ml (Haloperidoli decanoas) — GTIN 05909990077311
 - Depakine Chrono 300 200 mg + 87 mg (Natrii valproas + Acidum valproicum) — GTIN 05909990694327
 - Depakine Chrono 500 333 mg + 145 mg (Natrii valproas + Acidum valproicum) — GTIN 05909990694426
 - Depakine Chrono 500 333 mg + 145 mg (Natrii valproas + Acidum valproicum) — GTIN 05909991229610
@@ -37,6 +36,7 @@ https://dziennikmz.mz.gov.pl/DUM_MZ/2026/76/akt.pdf
 - Diacomit 250 mg (Stiripentolum) — GTIN 05909990017294
 - Diacomit 500 mg (Stiripentolum) — GTIN 05909990017263
 - Diacomit 500 mg (Stiripentolum) — GTIN 05909990017331
+- Efectin ER 37,5 37,5 mg (Venlafaxinum) — GTIN 05909991052324
 - Finlepsin 200 retard 200 mg (Carbamazepinum) — GTIN 05909991030315
 - Finlepsin 400 retard 400 mg (Carbamazepinum) — GTIN 05909991014216
 - Finlepsin 400 retard 400 mg (Carbamazepinum) — GTIN 05909991014223
