@@ -1,4 +1,4 @@
-# Strażnik ChPL — 2026-12-24
+# Strażnik ChPL — 2026-12-31
 
 Produkty sprawdzane: 818; błędy pobrania: 818; porównanie z poprzednim
 
