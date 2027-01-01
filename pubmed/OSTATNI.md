@@ -1,48 +1,58 @@
-# Przegląd PubMed — 2026-12-25 (ostatnie 7 dni)
+# Przegląd PubMed — 2027-01-01 (ostatnie 7 dni)
 
 Tylko wytyczne, metaanalizy, przeglądy systematyczne i RCT. Bez abstraktów. Nic nie zmienia kart automatycznie.
 
-Razem: 24 | METAANALIZA: 4 | PRZEGLĄD SYST.: 6 | RCT: 11 | INNE: 3
+Razem: 30 | WYTYCZNE: 1 | METAANALIZA: 3 | PRZEGLĄD SYST.: 14 | RCT: 11 | INNE: 1
 
-## NAJPIERW PRZECZYTAJ — farmakoterapia, wysoki poziom dowodu (3)
+## NAJPIERW PRZECZYTAJ — farmakoterapia, wysoki poziom dowodu (4)
 
-- **Novel Antipsychotic Medications and Cognitive Changes in Schizophrenia and Psychiatric Disorders: A Systematic Review and Meta-Analysis of Pre-Post Studies.** — Saudi medical journal — [PMID 43208620](https://pubmed.ncbi.nlm.nih.gov/43208620/) — _KLOZAPINA, OLANZAPINA, RISPERIDON, SCHIZOFRENIA_
-- **Clinical Predictors of Response to Maintenance Treatment With Valproate or Lamotrigine: A Systematic Review.** — Bipolar disorders — [PMID 43237485](https://pubmed.ncbi.nlm.nih.gov/43237485/) — _LAMOTRYGINA, LIT, WALPROINIAN_
-- **Perioperative pharmacological prophylaxis of postoperative delirium after major orthopedic surgery in older adults: a systematic review and network meta-analysis of randomized controlled trials.** — BMC geriatrics — [PMID 43229056](https://pubmed.ncbi.nlm.nih.gov/43229056/) — _ESKETAMINA_
+- **Efficacy of 6-Month Paliperidone Palmitate in Preventing Relapse Among Patients with Schizophrenia: A Systematic Review and Meta-Analysis.** — Brain and behavior — [PMID 43244296](https://pubmed.ncbi.nlm.nih.gov/43244296/) — _RISPERIDON, SCHIZOFRENIA_
+- **A Bayesian Network Meta-Analysis on Treatment-Emergent Insomnia Associated With Antipsychotic Use in Schizophrenia Patients: Stratified by Disease Stage and Treatment Duration.** — Pharmacoepidemiology and drug safety — [PMID 43253005](https://pubmed.ncbi.nlm.nih.gov/43253005/) — _ARYPIPRAZOL, BEZSENNOŚĆ, HALOPERIDOL, KLOZAPINA, OLANZAPINA, RISPERIDON, SCHIZOFRENIA_
+- **Clinician-Patient Communication in Esketamine and Psychedelic-Assisted Treatments: A Scoping Review.** — Alpha psychiatry — [PMID 43256178](https://pubmed.ncbi.nlm.nih.gov/43256178/) — _DEPRESJA, DEPRESJA-LEKOOPORNA, ESKETAMINA, LĘK, PTSD_
+- **Effects of drugs on musical performance in classical musicians-a systematic review.** — Frontiers in psychology — [PMID 43259893](https://pubmed.ncbi.nlm.nih.gov/43259893/) — _BENZODIAZEPINY_
 
-## METAANALIZA (4)
+## WYTYCZNE (1)
 
-- **Novel Antipsychotic Medications and Cognitive Changes in Schizophrenia and Psychiatric Disorders: A Systematic Review and Meta-Analysis of Pre-Post Studies.** — Saudi medical journal, 2026 Dec — [PMID 43208620](https://pubmed.ncbi.nlm.nih.gov/43208620/) — _KLOZAPINA, OLANZAPINA, RISPERIDON, SCHIZOFRENIA_
-- **Neural Correlates of Positive and Negative Emotion Processing in Individuals at High Risk for Bipolar Disorder.** — Bipolar disorders, 2027 Feb — [PMID 43237536](https://pubmed.ncbi.nlm.nih.gov/43237536/) — _CHAD_
-- **Depression, anxiety and PTSD symptoms in patients following emergency surgery: A systematic review and meta-analysis.** — Langenbeck's archives of surgery, 2026 Sep 29 — [PMID 43206596](https://pubmed.ncbi.nlm.nih.gov/43206596/) — _PTSD_
-- **Reduced cortical thickness in obsessive-compulsive disorder and candidate molecular correlates.** — Translational psychiatry, 2026 Oct 2 — [PMID 43223916](https://pubmed.ncbi.nlm.nih.gov/43223916/) — _OCD_
+- **Expert consensus on the psychosocial and emotional management of alopecia areata in adult and pediatric populations: practical recommendations from a Delphi study.** — Actas dermo-sifiliograficas, 2026 Dec 28 — [PMID 43250854](https://pubmed.ncbi.nlm.nih.gov/43250854/) — _SCHIZOFRENIA_
 
-## PRZEGLĄD SYST. (6)
+## METAANALIZA (3)
 
-- **Clinical Predictors of Response to Maintenance Treatment With Valproate or Lamotrigine: A Systematic Review.** — Bipolar disorders, 2027 Feb — [PMID 43237485](https://pubmed.ncbi.nlm.nih.gov/43237485/) — _LAMOTRYGINA, LIT, WALPROINIAN_
-- **Perioperative pharmacological prophylaxis of postoperative delirium after major orthopedic surgery in older adults: a systematic review and network meta-analysis of randomized controlled trials.** — BMC geriatrics, 2026 Oct 5 — [PMID 43229056](https://pubmed.ncbi.nlm.nih.gov/43229056/) — _ESKETAMINA_
-- **Choosing the appropriate rating scale for patient inclusion and primary endpoint definition in depression trials: MADRS or HAMD?** — BMC psychiatry, 2026 Dec 15 — [PMID 43224271](https://pubmed.ncbi.nlm.nih.gov/43224271/) — _DEPRESJA_
-- **Psychosocial interventions for pain following surgery among breast cancer survivors: a systematic review.** — BMJ open, 2026 Dec 24 — [PMID 43240975](https://pubmed.ncbi.nlm.nih.gov/43240975/) — _SCHIZOFRENIA_
-- **Inflammatory Biomarkers as Predictors of Treatment Response in First-Episode Psychosis: A Systematic Review.** — Early intervention in psychiatry, 2027 Jan — [PMID 43235604](https://pubmed.ncbi.nlm.nih.gov/43235604/) — _SCHIZOFRENIA_
-- **Scoping review of reviews: transition from at-risk states to first episode psychosis across ethnoracial and migrant populations.** — Frontiers in psychiatry, 2026 — [PMID 43225442](https://pubmed.ncbi.nlm.nih.gov/43225442/) — _SCHIZOFRENIA_
+- **Efficacy of 6-Month Paliperidone Palmitate in Preventing Relapse Among Patients with Schizophrenia: A Systematic Review and Meta-Analysis.** — Brain and behavior, 2027 Jan — [PMID 43244296](https://pubmed.ncbi.nlm.nih.gov/43244296/) — _RISPERIDON, SCHIZOFRENIA_
+- **Virtual reality interventions for suicide-related outcomes: a systematic review and meta-analysis.** — Frontiers in public health, 2026 — [PMID 43246298](https://pubmed.ncbi.nlm.nih.gov/43246298/) — _PTSD_
+- **The role of exercise-based interventions in the treatment of postpartum depression - A review of meta-analyses.** — Psychiatrike = Psychiatriki, 2026 Dec 16 — [PMID 43244632](https://pubmed.ncbi.nlm.nih.gov/43244632/) — _DEPRESJA_
+
+## PRZEGLĄD SYST. (14)
+
+- **A Bayesian Network Meta-Analysis on Treatment-Emergent Insomnia Associated With Antipsychotic Use in Schizophrenia Patients: Stratified by Disease Stage and Treatment Duration.** — Pharmacoepidemiology and drug safety, 2027 Jan — [PMID 43253005](https://pubmed.ncbi.nlm.nih.gov/43253005/) — _ARYPIPRAZOL, BEZSENNOŚĆ, HALOPERIDOL, KLOZAPINA, OLANZAPINA, RISPERIDON, SCHIZOFRENIA_
+- **Clinician-Patient Communication in Esketamine and Psychedelic-Assisted Treatments: A Scoping Review.** — Alpha psychiatry, 2026 Dec — [PMID 43256178](https://pubmed.ncbi.nlm.nih.gov/43256178/) — _DEPRESJA, DEPRESJA-LEKOOPORNA, ESKETAMINA, LĘK, PTSD_
+- **Intermittent Theta Burst Stimulation for Bipolar Depression: A Systematic Review.** — Alpha psychiatry, 2026 Dec — [PMID 43256164](https://pubmed.ncbi.nlm.nih.gov/43256164/) — _CHAD, DEPRESJA_
+- **Psychosocial experiences of people living with active diabetic foot ulcers during the wound-bearing period: a staged meta-synthesis.** — Frontiers in endocrinology, 2026 — [PMID 43246364](https://pubmed.ncbi.nlm.nih.gov/43246364/) — _SCHIZOFRENIA_
+- **Systematic review on the feasibility and efficacy of VR therapy for social anxiety treatment in children and adolescents.** — Frontiers in health services, 2026 — [PMID 43248015](https://pubmed.ncbi.nlm.nih.gov/43248015/) — _LĘK_
+- **Behavioral abnormalities relevant to schizophrenia in MK-801-exposed rodent models: a systematic review and meta-analysis.** — Frontiers in pharmacology, 2026 — [PMID 43247568](https://pubmed.ncbi.nlm.nih.gov/43247568/) — _SCHIZOFRENIA_
+- **Repetitive transcranial magnetic stimulation for sustaining the antidepressant effects of sleep deprivation and preventing symptom rebound in depression: a systematic review and preliminary meta-analysis.** — Frontiers in psychiatry, 2026 — [PMID 43247041](https://pubmed.ncbi.nlm.nih.gov/43247041/) — _DEPRESJA_
+- **Independent correlates of non-suicidal self-injury in patients with bipolar disorder: a systematic review.** — Frontiers in psychiatry, 2026 — [PMID 43249728](https://pubmed.ncbi.nlm.nih.gov/43249728/) — _CHAD_
+- **Bayesian network meta-analysis of psychosis-related outcomes associated with high- and low-potency cannabis use.** — Frontiers in psychiatry, 2026 — [PMID 43247756](https://pubmed.ncbi.nlm.nih.gov/43247756/) — _SCHIZOFRENIA_
+- **Genetic research on dysfunctions in defensive dynamics in panic disorder and agoraphobia.** — Frontiers in psychiatry, 2026 — [PMID 43249480](https://pubmed.ncbi.nlm.nih.gov/43249480/) — _LĘK_
+- **Effects of drugs on musical performance in classical musicians-a systematic review.** — Frontiers in psychology, 2026 — [PMID 43259893](https://pubmed.ncbi.nlm.nih.gov/43259893/) — _BENZODIAZEPINY_
+- **The effect of mindfulness meditation therapy on depression in elderly residents in nursing homes: a systematic review.** — Frontiers in psychology, 2026 — [PMID 43248092](https://pubmed.ncbi.nlm.nih.gov/43248092/) — _DEPRESJA_
+- **Effectiveness of self-management interventions for individuals with schizophrenia: a systematic review and meta-analysis.** — Frontiers in psychology, 2026 — [PMID 43256062](https://pubmed.ncbi.nlm.nih.gov/43256062/) — _SCHIZOFRENIA_
+- **Comparative efficacy of antidepressants, noninvasive brain stimulation, and their combination for major depressive disorder in young people: A network meta-analysis of randomized controlled trials.** — Psychological medicine, 2026 Dec 28 — [PMID 43244833](https://pubmed.ncbi.nlm.nih.gov/43244833/) — _DEPRESJA_
 
 ## RCT (11)
 
-- **Robustness of cost-effectiveness outcomes for escitalopram and milnacipran: A sensitivity analysis study.** — Indian journal of pharmacology, 2027 Jan 1 — [PMID 43215070](https://pubmed.ncbi.nlm.nih.gov/43215070/) — _DEPRESJA, ESCYTALOPRAM_
-- **Cognitive behavioral therapy for insomnia to reduce systemic inflammation in people with HIV.** — AIDS (London, England), 2027 Feb 1 — [PMID 43209101](https://pubmed.ncbi.nlm.nih.gov/43209101/) — _BEZSENNOŚĆ_
-- **EEG Characterization Analysis of Insomnia Patients Undergoing Transcutaneous Auricular Vagus Nerve Stimulation.** — Annual International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE Engineering in Medicine and Biology Society. Annual International Conference, 2026 Jul — [PMID 43232774](https://pubmed.ncbi.nlm.nih.gov/43232774/) — _BEZSENNOŚĆ_
-- **Effects of transcutaneous auricular vagus nerve stimulation on lateral hypothalamic functional connectivity in chronic insomnia: a randomized, sham-controlled fMRI study with exploratory prediction of treatment response.** — BMC psychiatry, 2026 Oct 1 — [PMID 43224310](https://pubmed.ncbi.nlm.nih.gov/43224310/) — _BEZSENNOŚĆ_
-- **What's Important: Schedule and Engage (WISE-Therapy) - a qualitative content analysis of participant-perceived therapeutic processes in group psychotherapy for depression.** — BMC psychology, 2026 Dec 1 — [PMID 43224526](https://pubmed.ncbi.nlm.nih.gov/43224526/) — _DEPRESJA_
-- **Effect of Action-Based Cognitive Remediation Combined With Psychotherapy on Cognition in People With Mood Disorders: A Randomised Controlled Trial.** — Bipolar disorders, 2027 Feb — [PMID 43237520](https://pubmed.ncbi.nlm.nih.gov/43237520/) — _DEPRESJA_
-- **Pharmacological fMRI of Emotional Voice Processing: A Comparison of Placebo, Bupropion, and Modafinil.** — Human psychopharmacology, 2027 Jan — [PMID 43235847](https://pubmed.ncbi.nlm.nih.gov/43235847/) — _BUPROPION_
-- **Present-Centered Therapy vs Trauma-Focused Therapy for Co-Occurring PTSD and Substance Use Disorders: A Randomized Clinical Trial.** — JAMA network open, 2026 Dec 1 — [PMID 43226991](https://pubmed.ncbi.nlm.nih.gov/43226991/) — _PTSD_
-- **Single-dose Intravenous Ketamine Following a Medically Serious Suicide Attempt.** — NEJM evidence, 2027 Jan — [PMID 43226617](https://pubmed.ncbi.nlm.nih.gov/43226617/) — _ESKETAMINA_
-- **Cerebellar stimulation modulates working memory performance and anterior cerebellum-thalamic-cortical network connectivity in a subgroup of individuals with early course psychosis.** — Translational psychiatry, 2026 Oct 1 — [PMID 43223906](https://pubmed.ncbi.nlm.nih.gov/43223906/) — _SCHIZOFRENIA_
-- **Zuranolone for the treatment of postpartum depression: A plain language summary of the SKYLARK clinical study.** — Women's health (London, England), 2026 Jan-Dec — [PMID 43230620](https://pubmed.ncbi.nlm.nih.gov/43230620/) — _DEPRESJA_
+- **Integrated Acupuncture for Moderate Depression: A Randomized Clinical Trial.** — JAMA network open, 2026 Dec 1 — [PMID 43245249](https://pubmed.ncbi.nlm.nih.gov/43245249/) — _DEPRESJA, SERTRALINA_
+- **Efficacy and safety of toludesvenlafaxine versus venlafaxine in depression: a multicenter, open-label, randomized controlled trial.** — Journal of Zhejiang University. Science. B, 2026 Nov 6 — [PMID 43251440](https://pubmed.ncbi.nlm.nih.gov/43251440/) — _DEPRESJA, WENLAFAKSYNA_
+- **Guipi Decoction for Late-Life Depression: A Randomized Open-Label Trial Evaluating Cortical Plasticity Using Transcranial Magnetic Stimulation.** — Journal of visualized experiments : JoVE, 2026 Nov 27 — [PMID 43257115](https://pubmed.ncbi.nlm.nih.gov/43257115/) — _DEPRESJA, ESCYTALOPRAM_
+- **Understanding the Role of Distress Intolerance in a Digital Safety Behavior Intervention for Appearance Concerns.** — Behavior therapy, 2027 Jan — [PMID 43263554](https://pubmed.ncbi.nlm.nih.gov/43263554/) — _LĘK_
+- **Effects of Transcranial Direct Current Stimulation on Anxiety Symptoms and Neurophysiological Markers: A Randomized Controlled Trial.** — Depression and anxiety, 2026 — [PMID 43251962](https://pubmed.ncbi.nlm.nih.gov/43251962/) — _LĘK_
+- **Preoperative Vortioxetine for Postoperative Pain Management Following Laparoscopic Cholecystectomy: A Randomized Controlled Proof of Concept Study.** — Drug design, development and therapy, 2026 — [PMID 43245852](https://pubmed.ncbi.nlm.nih.gov/43245852/) — _WORTIOKSETYNA_
+- **Effect of a Single Intraoperative Low-Dose Esketamine Injection on Postoperative Recovery Quality in Patients Undergoing Laparoscopic Cholecystectomy as Day Surgery: A Randomized Controlled Trial.** — Drug design, development and therapy, 2026 — [PMID 43248740](https://pubmed.ncbi.nlm.nih.gov/43248740/) — _ESKETAMINA_
+- **A First-In-Human Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of Elunetirom, a Brain-Targeting Thyromimetic.** — Journal of clinical pharmacology, 2027 Jan — [PMID 43254729](https://pubmed.ncbi.nlm.nih.gov/43254729/) — _DEPRESJA_
+- **Effects of opioid-free anaesthesia on postoperative delirium after gastrointestinal surgery in frail elderly patients: A study protocol for a single-centre, prospective, randomized controlled trial.** — PloS one, 2026 — [PMID 43262510](https://pubmed.ncbi.nlm.nih.gov/43262510/) — _ESKETAMINA_
+- **The effectiveness of art therapy on depression in Parkinson's disease.** — Psychiatria Danubina, 2026 Nov — [PMID 43243623](https://pubmed.ncbi.nlm.nih.gov/43243623/) — _DEPRESJA_
+- **Matching individuals to digital single-session interventions for depression: a machine-learning analysis of treatment-effect heterogeneity.** — Psychological medicine, 2026 Dec 28 — [PMID 43244838](https://pubmed.ncbi.nlm.nih.gov/43244838/) — _DEPRESJA_
 
-## INNE (3)
+## INNE (1)
 
-- **Pharmacological treatments for attention-deficit and hyperactivity disorder and comorbid substance use disorder: A systematic review and network meta-analysis.** — Addiction (Abingdon, England), 2026 Dec 18 — [PMID 43208943](https://pubmed.ncbi.nlm.nih.gov/43208943/) — _ADHD-LEKI, BUPROPION_
-- **Comparative effect of dietary interventions for depression and anxiety in patients with elevated cardiometabolic risk: a network meta-analysis of randomized controlled trials.** — BMC public health, 2026 Sep 17 — [PMID 43235323](https://pubmed.ncbi.nlm.nih.gov/43235323/) — _DEPRESJA_
-- **Efficacy and Acceptability of Antidepressants for Japanese Adults with Major Depressive Disorder: A Systematic Review and Network Meta-analysis of Randomized Controlled Trials Using Dosages Approved in Japan.** — Psychiatry and clinical neurosciences, 2026 Dec 19 — [PMID 43216954](https://pubmed.ncbi.nlm.nih.gov/43216954/) — _DEPRESJA_
+- **Comparative efficacy of dexamethasone, esketamine, and dexmedetomidine for the prevention of rebound pain after peripheral nerve block: A systematic review and network meta-analysis of randomized controlled trials.** — Journal of clinical anesthesia, 2026 Dec 28 — [PMID 43250505](https://pubmed.ncbi.nlm.nih.gov/43250505/) — _ESKETAMINA_
 

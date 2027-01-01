@@ -1,11 +1,55 @@
 [
  {
-  "pmid": "43208620",
-  "poziom": "METAANALIZA",
-  "tytul": "Novel Antipsychotic Medications and Cognitive Changes in Schizophrenia and Psychiatric Disorders: A Systematic Review and Meta-Analysis of Pre-Post Studies.",
-  "czasopismo": "Saudi medical journal",
-  "data": "2026 Dec",
+  "pmid": "43250854",
+  "poziom": "WYTYCZNE",
+  "tytul": "Expert consensus on the psychosocial and emotional management of alopecia areata in adult and pediatric populations: practical recommendations from a Delphi study.",
+  "czasopismo": "Actas dermo-sifiliograficas",
+  "data": "2026 Dec 28",
   "tematy": [
+   "SCHIZOFRENIA"
+  ]
+ },
+ {
+  "pmid": "43244296",
+  "poziom": "METAANALIZA",
+  "tytul": "Efficacy of 6-Month Paliperidone Palmitate in Preventing Relapse Among Patients with Schizophrenia: A Systematic Review and Meta-Analysis.",
+  "czasopismo": "Brain and behavior",
+  "data": "2027 Jan",
+  "tematy": [
+   "RISPERIDON",
+   "SCHIZOFRENIA"
+  ]
+ },
+ {
+  "pmid": "43246298",
+  "poziom": "METAANALIZA",
+  "tytul": "Virtual reality interventions for suicide-related outcomes: a systematic review and meta-analysis.",
+  "czasopismo": "Frontiers in public health",
+  "data": "2026",
+  "tematy": [
+   "PTSD"
+  ]
+ },
+ {
+  "pmid": "43244632",
+  "poziom": "METAANALIZA",
+  "tytul": "The role of exercise-based interventions in the treatment of postpartum depression - A review of meta-analyses.",
+  "czasopismo": "Psychiatrike = Psychiatriki",
+  "data": "2026 Dec 16",
+  "tematy": [
+   "DEPRESJA"
+  ]
+ },
+ {
+  "pmid": "43253005",
+  "poziom": "PRZEGLĄD SYST.",
+  "tytul": "A Bayesian Network Meta-Analysis on Treatment-Emergent Insomnia Associated With Antipsychotic Use in Schizophrenia Patients: Stratified by Disease Stage and Treatment Duration.",
+  "czasopismo": "Pharmacoepidemiology and drug safety",
+  "data": "2027 Jan",
+  "tematy": [
+   "ARYPIPRAZOL",
+   "BEZSENNOŚĆ",
+   "HALOPERIDOL",
    "KLOZAPINA",
    "OLANZAPINA",
    "RISPERIDON",
@@ -13,91 +57,84 @@
   ]
  },
  {
-  "pmid": "43237536",
-  "poziom": "METAANALIZA",
-  "tytul": "Neural Correlates of Positive and Negative Emotion Processing in Individuals at High Risk for Bipolar Disorder.",
-  "czasopismo": "Bipolar disorders",
-  "data": "2027 Feb",
+  "pmid": "43256178",
+  "poziom": "PRZEGLĄD SYST.",
+  "tytul": "Clinician-Patient Communication in Esketamine and Psychedelic-Assisted Treatments: A Scoping Review.",
+  "czasopismo": "Alpha psychiatry",
+  "data": "2026 Dec",
   "tematy": [
-   "CHAD"
-  ]
- },
- {
-  "pmid": "43206596",
-  "poziom": "METAANALIZA",
-  "tytul": "Depression, anxiety and PTSD symptoms in patients following emergency surgery: A systematic review and meta-analysis.",
-  "czasopismo": "Langenbeck's archives of surgery",
-  "data": "2026 Sep 29",
-  "tematy": [
+   "DEPRESJA",
+   "DEPRESJA-LEKOOPORNA",
+   "ESKETAMINA",
+   "LĘK",
    "PTSD"
   ]
  },
  {
-  "pmid": "43223916",
-  "poziom": "METAANALIZA",
-  "tytul": "Reduced cortical thickness in obsessive-compulsive disorder and candidate molecular correlates.",
-  "czasopismo": "Translational psychiatry",
-  "data": "2026 Oct 2",
+  "pmid": "43256164",
+  "poziom": "PRZEGLĄD SYST.",
+  "tytul": "Intermittent Theta Burst Stimulation for Bipolar Depression: A Systematic Review.",
+  "czasopismo": "Alpha psychiatry",
+  "data": "2026 Dec",
   "tematy": [
-   "OCD"
+   "CHAD",
+   "DEPRESJA"
   ]
  },
  {
-  "pmid": "43237485",
+  "pmid": "43246364",
   "poziom": "PRZEGLĄD SYST.",
-  "tytul": "Clinical Predictors of Response to Maintenance Treatment With Valproate or Lamotrigine: A Systematic Review.",
-  "czasopismo": "Bipolar disorders",
-  "data": "2027 Feb",
+  "tytul": "Psychosocial experiences of people living with active diabetic foot ulcers during the wound-bearing period: a staged meta-synthesis.",
+  "czasopismo": "Frontiers in endocrinology",
+  "data": "2026",
   "tematy": [
-   "LAMOTRYGINA",
-   "LIT",
-   "WALPROINIAN"
+   "SCHIZOFRENIA"
   ]
  },
  {
-  "pmid": "43229056",
+  "pmid": "43248015",
   "poziom": "PRZEGLĄD SYST.",
-  "tytul": "Perioperative pharmacological prophylaxis of postoperative delirium after major orthopedic surgery in older adults: a systematic review and network meta-analysis of randomized controlled trials.",
-  "czasopismo": "BMC geriatrics",
-  "data": "2026 Oct 5",
+  "tytul": "Systematic review on the feasibility and efficacy of VR therapy for social anxiety treatment in children and adolescents.",
+  "czasopismo": "Frontiers in health services",
+  "data": "2026",
   "tematy": [
-   "ESKETAMINA"
+   "LĘK"
   ]
  },
  {
-  "pmid": "43224271",
+  "pmid": "43247568",
   "poziom": "PRZEGLĄD SYST.",
-  "tytul": "Choosing the appropriate rating scale for patient inclusion and primary endpoint definition in depression trials: MADRS or HAMD?",
-  "czasopismo": "BMC psychiatry",
-  "data": "2026 Dec 15",
+  "tytul": "Behavioral abnormalities relevant to schizophrenia in MK-801-exposed rodent models: a systematic review and meta-analysis.",
+  "czasopismo": "Frontiers in pharmacology",
+  "data": "2026",
+  "tematy": [
+   "SCHIZOFRENIA"
+  ]
+ },
+ {
+  "pmid": "43247041",
+  "poziom": "PRZEGLĄD SYST.",
+  "tytul": "Repetitive transcranial magnetic stimulation for sustaining the antidepressant effects of sleep deprivation and preventing symptom rebound in depression: a systematic review and preliminary meta-analysis.",
+  "czasopismo": "Frontiers in psychiatry",
+  "data": "2026",
   "tematy": [
    "DEPRESJA"
   ]
  },
  {
-  "pmid": "43240975",
+  "pmid": "43249728",
   "poziom": "PRZEGLĄD SYST.",
-  "tytul": "Psychosocial interventions for pain following surgery among breast cancer survivors: a systematic review.",
-  "czasopismo": "BMJ open",
-  "data": "2026 Dec 24",
+  "tytul": "Independent correlates of non-suicidal self-injury in patients with bipolar disorder: a systematic review.",
+  "czasopismo": "Frontiers in psychiatry",
+  "data": "2026",
   "tematy": [
-   "SCHIZOFRENIA"
+   "CHAD"
   ]
  },
  {
-  "pmid": "43235604",
+  "pmid": "43247756",
   "poziom": "PRZEGLĄD SYST.",
-  "tytul": "Inflammatory Biomarkers as Predictors of Treatment Response in First-Episode Psychosis: A Systematic Review.",
-  "czasopismo": "Early intervention in psychiatry",
-  "data": "2027 Jan",
-  "tematy": [
-   "SCHIZOFRENIA"
-  ]
- },
- {
-  "pmid": "43225442",
-  "poziom": "PRZEGLĄD SYST.",
-  "tytul": "Scoping review of reviews: transition from at-risk states to first episode psychosis across ethnoracial and migrant populations.",
+  "tytul": "Bayesian network meta-analysis of psychosis-related outcomes associated with high- and low-potency cannabis use.",
   "czasopismo": "Frontiers in psychiatry",
   "data": "2026",
   "tematy": [
@@ -105,145 +142,176 @@
   ]
  },
  {
-  "pmid": "43215070",
+  "pmid": "43249480",
+  "poziom": "PRZEGLĄD SYST.",
+  "tytul": "Genetic research on dysfunctions in defensive dynamics in panic disorder and agoraphobia.",
+  "czasopismo": "Frontiers in psychiatry",
+  "data": "2026",
+  "tematy": [
+   "LĘK"
+  ]
+ },
+ {
+  "pmid": "43259893",
+  "poziom": "PRZEGLĄD SYST.",
+  "tytul": "Effects of drugs on musical performance in classical musicians-a systematic review.",
+  "czasopismo": "Frontiers in psychology",
+  "data": "2026",
+  "tematy": [
+   "BENZODIAZEPINY"
+  ]
+ },
+ {
+  "pmid": "43248092",
+  "poziom": "PRZEGLĄD SYST.",
+  "tytul": "The effect of mindfulness meditation therapy on depression in elderly residents in nursing homes: a systematic review.",
+  "czasopismo": "Frontiers in psychology",
+  "data": "2026",
+  "tematy": [
+   "DEPRESJA"
+  ]
+ },
+ {
+  "pmid": "43256062",
+  "poziom": "PRZEGLĄD SYST.",
+  "tytul": "Effectiveness of self-management interventions for individuals with schizophrenia: a systematic review and meta-analysis.",
+  "czasopismo": "Frontiers in psychology",
+  "data": "2026",
+  "tematy": [
+   "SCHIZOFRENIA"
+  ]
+ },
+ {
+  "pmid": "43244833",
+  "poziom": "PRZEGLĄD SYST.",
+  "tytul": "Comparative efficacy of antidepressants, noninvasive brain stimulation, and their combination for major depressive disorder in young people: A network meta-analysis of randomized controlled trials.",
+  "czasopismo": "Psychological medicine",
+  "data": "2026 Dec 28",
+  "tematy": [
+   "DEPRESJA"
+  ]
+ },
+ {
+  "pmid": "43245249",
   "poziom": "RCT",
-  "tytul": "Robustness of cost-effectiveness outcomes for escitalopram and milnacipran: A sensitivity analysis study.",
-  "czasopismo": "Indian journal of pharmacology",
-  "data": "2027 Jan 1",
+  "tytul": "Integrated Acupuncture for Moderate Depression: A Randomized Clinical Trial.",
+  "czasopismo": "JAMA network open",
+  "data": "2026 Dec 1",
+  "tematy": [
+   "DEPRESJA",
+   "SERTRALINA"
+  ]
+ },
+ {
+  "pmid": "43251440",
+  "poziom": "RCT",
+  "tytul": "Efficacy and safety of toludesvenlafaxine versus venlafaxine in depression: a multicenter, open-label, randomized controlled trial.",
+  "czasopismo": "Journal of Zhejiang University. Science. B",
+  "data": "2026 Nov 6",
+  "tematy": [
+   "DEPRESJA",
+   "WENLAFAKSYNA"
+  ]
+ },
+ {
+  "pmid": "43257115",
+  "poziom": "RCT",
+  "tytul": "Guipi Decoction for Late-Life Depression: A Randomized Open-Label Trial Evaluating Cortical Plasticity Using Transcranial Magnetic Stimulation.",
+  "czasopismo": "Journal of visualized experiments : JoVE",
+  "data": "2026 Nov 27",
   "tematy": [
    "DEPRESJA",
    "ESCYTALOPRAM"
   ]
  },
  {
-  "pmid": "43209101",
+  "pmid": "43263554",
   "poziom": "RCT",
-  "tytul": "Cognitive behavioral therapy for insomnia to reduce systemic inflammation in people with HIV.",
-  "czasopismo": "AIDS (London, England)",
-  "data": "2027 Feb 1",
-  "tematy": [
-   "BEZSENNOŚĆ"
-  ]
- },
- {
-  "pmid": "43232774",
-  "poziom": "RCT",
-  "tytul": "EEG Characterization Analysis of Insomnia Patients Undergoing Transcutaneous Auricular Vagus Nerve Stimulation.",
-  "czasopismo": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE Engineering in Medicine and Biology Society. Annual International Conference",
-  "data": "2026 Jul",
-  "tematy": [
-   "BEZSENNOŚĆ"
-  ]
- },
- {
-  "pmid": "43224310",
-  "poziom": "RCT",
-  "tytul": "Effects of transcutaneous auricular vagus nerve stimulation on lateral hypothalamic functional connectivity in chronic insomnia: a randomized, sham-controlled fMRI study with exploratory prediction of treatment response.",
-  "czasopismo": "BMC psychiatry",
-  "data": "2026 Oct 1",
-  "tematy": [
-   "BEZSENNOŚĆ"
-  ]
- },
- {
-  "pmid": "43224526",
-  "poziom": "RCT",
-  "tytul": "What's Important: Schedule and Engage (WISE-Therapy) - a qualitative content analysis of participant-perceived therapeutic processes in group psychotherapy for depression.",
-  "czasopismo": "BMC psychology",
-  "data": "2026 Dec 1",
-  "tematy": [
-   "DEPRESJA"
-  ]
- },
- {
-  "pmid": "43237520",
-  "poziom": "RCT",
-  "tytul": "Effect of Action-Based Cognitive Remediation Combined With Psychotherapy on Cognition in People With Mood Disorders: A Randomised Controlled Trial.",
-  "czasopismo": "Bipolar disorders",
-  "data": "2027 Feb",
-  "tematy": [
-   "DEPRESJA"
-  ]
- },
- {
-  "pmid": "43235847",
-  "poziom": "RCT",
-  "tytul": "Pharmacological fMRI of Emotional Voice Processing: A Comparison of Placebo, Bupropion, and Modafinil.",
-  "czasopismo": "Human psychopharmacology",
+  "tytul": "Understanding the Role of Distress Intolerance in a Digital Safety Behavior Intervention for Appearance Concerns.",
+  "czasopismo": "Behavior therapy",
   "data": "2027 Jan",
   "tematy": [
-   "BUPROPION"
+   "LĘK"
   ]
  },
  {
-  "pmid": "43226991",
+  "pmid": "43251962",
   "poziom": "RCT",
-  "tytul": "Present-Centered Therapy vs Trauma-Focused Therapy for Co-Occurring PTSD and Substance Use Disorders: A Randomized Clinical Trial.",
-  "czasopismo": "JAMA network open",
-  "data": "2026 Dec 1",
+  "tytul": "Effects of Transcranial Direct Current Stimulation on Anxiety Symptoms and Neurophysiological Markers: A Randomized Controlled Trial.",
+  "czasopismo": "Depression and anxiety",
+  "data": "2026",
   "tematy": [
-   "PTSD"
+   "LĘK"
   ]
  },
  {
-  "pmid": "43226617",
+  "pmid": "43245852",
   "poziom": "RCT",
-  "tytul": "Single-dose Intravenous Ketamine Following a Medically Serious Suicide Attempt.",
-  "czasopismo": "NEJM evidence",
-  "data": "2027 Jan",
+  "tytul": "Preoperative Vortioxetine for Postoperative Pain Management Following Laparoscopic Cholecystectomy: A Randomized Controlled Proof of Concept Study.",
+  "czasopismo": "Drug design, development and therapy",
+  "data": "2026",
+  "tematy": [
+   "WORTIOKSETYNA"
+  ]
+ },
+ {
+  "pmid": "43248740",
+  "poziom": "RCT",
+  "tytul": "Effect of a Single Intraoperative Low-Dose Esketamine Injection on Postoperative Recovery Quality in Patients Undergoing Laparoscopic Cholecystectomy as Day Surgery: A Randomized Controlled Trial.",
+  "czasopismo": "Drug design, development and therapy",
+  "data": "2026",
   "tematy": [
    "ESKETAMINA"
   ]
  },
  {
-  "pmid": "43223906",
+  "pmid": "43254729",
   "poziom": "RCT",
-  "tytul": "Cerebellar stimulation modulates working memory performance and anterior cerebellum-thalamic-cortical network connectivity in a subgroup of individuals with early course psychosis.",
-  "czasopismo": "Translational psychiatry",
-  "data": "2026 Oct 1",
+  "tytul": "A First-In-Human Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of Elunetirom, a Brain-Targeting Thyromimetic.",
+  "czasopismo": "Journal of clinical pharmacology",
+  "data": "2027 Jan",
   "tematy": [
-   "SCHIZOFRENIA"
+   "DEPRESJA"
   ]
  },
  {
-  "pmid": "43230620",
+  "pmid": "43262510",
   "poziom": "RCT",
-  "tytul": "Zuranolone for the treatment of postpartum depression: A plain language summary of the SKYLARK clinical study.",
-  "czasopismo": "Women's health (London, England)",
-  "data": "2026 Jan-Dec",
+  "tytul": "Effects of opioid-free anaesthesia on postoperative delirium after gastrointestinal surgery in frail elderly patients: A study protocol for a single-centre, prospective, randomized controlled trial.",
+  "czasopismo": "PloS one",
+  "data": "2026",
+  "tematy": [
+   "ESKETAMINA"
+  ]
+ },
+ {
+  "pmid": "43243623",
+  "poziom": "RCT",
+  "tytul": "The effectiveness of art therapy on depression in Parkinson's disease.",
+  "czasopismo": "Psychiatria Danubina",
+  "data": "2026 Nov",
   "tematy": [
    "DEPRESJA"
   ]
  },
  {
-  "pmid": "43208943",
-  "poziom": "INNE",
-  "tytul": "Pharmacological treatments for attention-deficit and hyperactivity disorder and comorbid substance use disorder: A systematic review and network meta-analysis.",
-  "czasopismo": "Addiction (Abingdon, England)",
-  "data": "2026 Dec 18",
-  "tematy": [
-   "ADHD-LEKI",
-   "BUPROPION"
-  ]
- },
- {
-  "pmid": "43235323",
-  "poziom": "INNE",
-  "tytul": "Comparative effect of dietary interventions for depression and anxiety in patients with elevated cardiometabolic risk: a network meta-analysis of randomized controlled trials.",
-  "czasopismo": "BMC public health",
-  "data": "2026 Sep 17",
+  "pmid": "43244838",
+  "poziom": "RCT",
+  "tytul": "Matching individuals to digital single-session interventions for depression: a machine-learning analysis of treatment-effect heterogeneity.",
+  "czasopismo": "Psychological medicine",
+  "data": "2026 Dec 28",
   "tematy": [
    "DEPRESJA"
   ]
  },
  {
-  "pmid": "43216954",
+  "pmid": "43250505",
   "poziom": "INNE",
-  "tytul": "Efficacy and Acceptability of Antidepressants for Japanese Adults with Major Depressive Disorder: A Systematic Review and Network Meta-analysis of Randomized Controlled Trials Using Dosages Approved in Japan.",
-  "czasopismo": "Psychiatry and clinical neurosciences",
-  "data": "2026 Dec 19",
+  "tytul": "Comparative efficacy of dexamethasone, esketamine, and dexmedetomidine for the prevention of rebound pain after peripheral nerve block: A systematic review and network meta-analysis of randomized controlled trials.",
+  "czasopismo": "Journal of clinical anesthesia",
+  "data": "2026 Dec 28",
   "tematy": [
-   "DEPRESJA"
+   "ESKETAMINA"
   ]
  }
 ]
